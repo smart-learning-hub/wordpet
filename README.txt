@@ -1,2 +1,28 @@
-WordPet 2.1
-GitHub Pages: upload all files in wordpet folder to existing repository root, commit to main. Keep original storage key and schema 2. Back up first. Existing IDs and question order retained. 281 points / 864 questions. New questions authored for this version, approximate levels, not independently dictionary-verified. Adaptive ladder scheduler retained, not FSRS. Shop and parent reward management local only. No API or account required.
+WordPet 2.2.0 — 智能記憶與萌寵成長版
+
+【升級步驟】
+1. 在現有 WordPet 2.1 的「管理」下載學習備份 JSON，存放在私人裝置。不要上傳備份至公開 GitHub。
+2. 關閉其他已開啟的 WordPet 分頁或主畫面 App，避免不同分頁互相覆蓋資料。
+3. 將本資料夾內9個文件上傳至原有 smart-learning-hub/wordpet repository 根目錄，覆蓋同名文件，直接提交 main。
+   https://github.com/smart-learning-hub/wordpet/upload/main
+4. 確認 Actions 的最新 pages build and deployment 顯示綠色勾號。
+5. 用原有裝置及瀏覽器開啟 https://smart-learning-hub.github.io/wordpet/?v=2.2
+   首頁應顯示 2.2。若仍顯示舊版，關閉舊分頁再開啟；不要清除網站資料。
+6. 在原有網址的同一瀏覽器／PWA 安裝環境核對小布丁名稱、XP、食物、金幣及收藏。若資料缺失，先停止答題，使用備份還原。
+7. 更新後的 App 仍使用原有儲存鍵 wordpet-pwa-v2 及 schema 2。不同瀏覽器／無痕分頁／主畫面 App 的儲存區可能不同，並非跨裝置同步。
+
+【新增功能】
+• 500知識點／1500題：詞彙250、語境100、搭配60、介詞40、語法50。原281個ID與864道題、題型順序保留。
+• 橫屏左右分欄、竪屏答題後定位解析、固定下一題按鈕。長內容可在分欄獨立滾動。
+• 五維獨立訓練XP；每100XP升一級，掌握數獨立統計。舊五維XP只能從現有紀錄保守估算，原總XP不變。
+• 飽食度非線性變化，最低10%；快樂值最低20%。假期模式暫停下降，不生病、不死亡、不扣能力或獎杯。首次升級後才開始計時。
+• FSRS-6核心公式、90%目標記憶保留率、10分鐘學習／重學步驟。答錯或提示按Again、獨立答對按Good。日程保留至下一次有效複習才更新；長期掌握仍需多日、多題型。預設參數，未訓練個人權重，非官方完整FSRS套件。
+• A2/B1/B1+/B2新知識篩選，已學知識仍會複習；20題程度小測（各級5題）不發放獎勵，不改正常學習紀錄。分級及測試非正式CEFR認證。
+• 原創SVG四款寵物、簡單動畫、房間裝飾及3件新增家具；新增早期成就及HTML列印獎狀。
+• 家長管理PIN（可選4–8位數字），僅為本機日常操作限制，不是安全帳戶或跨裝置認證。請記住PIN；設定前先備份。
+• 週報從2.2開始統計。舊版總數保留，不補造舊版每日正確率。
+• 自動檢查Service Worker更新，提供檢查更新／更新新版按鈕；新版仍須將完整文件提交至GitHub。更新不應清除本機資料。
+
+【測試及限制】
+本次59項自動檢查通過（37項Chromium介面互動／模擬儲存、17項排程及題庫、5項Service Worker事件模擬）。真正HTTPS部署、iOS Safari及主畫面安裝、離線重新啟動、實際PIN WebCrypto與自動版本更新需部署後驗收。新增題目為原創，已進行結構檢查，但未逐條獨立詞典核查或正式CEFR校準。長期記憶排程以模擬時間測試，尚未經數週真實學習驗證。無需外部API。跨裝置同步未實作。
+FSRS參考：https://github.com/open-spaced-repetition/awesome-fsrs/wiki/The-Algorithm
