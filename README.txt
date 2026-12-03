@@ -1,11 +1,2 @@
-WordPet 2.0 — 初始開發版
-
-使用：解壓後開啟 wordpet/index.html 可試用；完整 PWA 請在資料夾內執行 python -m http.server 8080，再開 http://localhost:8080，或將資料夾內全部檔案上傳 GitHub Pages repository 根目錄（main / root）。iPad Safari 分享→加入主畫面。首次在線載入後才可使用離線快取。
-
-題庫：115 知識點／330 題，原創示範內容，難度為初步估計，未經完整外部詞典或教材逐條核對。bank.js 為內置題庫，可透過管理頁匯入 JSON 陣列，欄位 id（唯一）、cat（0詞彙、1語境、2搭配、3介詞、4語法）、title、level、questions（至少兩題；每題 prompt, answer, options〔空陣列表示輸入題〕, explanation, sentence〔**標記**〕, audio）。
-
-記憶算法：自適應階梯，非 FSRS。到期無提示答對依次安排 10 分鐘、1、3、7、14、30、60、90 日；答錯降兩階並於10分鐘後複習，提示降一階。至少5階、4個不同日期、2種題目變體才認定掌握。第7階且符合掌握條件認定長期掌握。自由挑戰可額外學新知，已提前練習的知識點不提升熟練度。不同詞義與搭配分開追蹤。
-
-備份：同一來源網址上的 v1 資料可在初次啟用時遷移寵物資源及舊詞彙，舊詞彙須重新評估，舊版歷史統計不完整遷移。跨裝置須手動匯出/還原。公開 GitHub 不應上傳個人備份。獎狀以 HTML 下載並由瀏覽器列印或另存 PDF。
-
-目前限制：尚未部署、實機及 Service Worker 離線安裝未驗證；寵物以 emoji 示意、禮品為寶箱及成就收藏，未有家具商店、現實禮品兌換或雲同步。部分較高成就需要擴充題庫。已通過 JS 語法、題庫結構及排程單元檢查。
+WordPet 2.1
+GitHub Pages: upload all files in wordpet folder to existing repository root, commit to main. Keep original storage key and schema 2. Back up first. Existing IDs and question order retained. 281 points / 864 questions. New questions authored for this version, approximate levels, not independently dictionary-verified. Adaptive ladder scheduler retained, not FSRS. Shop and parent reward management local only. No API or account required.
