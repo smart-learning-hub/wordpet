@@ -1,7 +1,7 @@
 'use strict';
 
 globalThis.WPCurriculum = {
-  levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  levels: ['A1', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'C1', 'C2'],
   modules: {
     grammar: '語法', vocabulary: '詞彙與多義', collocation: '搭配', idiom: '慣用語',
     phrasal: '片語動詞', preposition: '介詞', formation: '構詞',

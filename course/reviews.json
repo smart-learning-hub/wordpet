@@ -1,0 +1,917 @@
+{
+  "a2-borrow-and-lend": {
+    "fingerprint": "4ae709e3aedf2669f4c2d0e35604cc392fe4595ac493343417c1a8c660844d90",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "A2，依据日常物品及直接信息交换；未声称整组题由 CEFR 官方定级。",
+      "grammar": "Cambridge Grammar 对照 borrow + from、lend + to、双宾语及 lent。",
+      "meaning": "借入词义明确有归还意图；借出为临时许可；未混入银行等其他义项。",
+      "taskDiversity": "定来源、转换参与者视角和过去式、交际请求、补语介词、读出借期分别训练。",
+      "levelEvidence": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale 对照 A2 熟悉主题、直接信息交换。",
+      "externalSources": "https://dictionary.cambridge.org/uk/grammar/british-grammar/word-choice-lend-and-borrow 及 https://dictionary.cambridge.org/dictionary/learner-english/lend 支撑方向、补语、过去式及词义。",
+      "courseAlignment": "词汇与多义 A2；与 a2plus-bring-or-take 共享视角判断策略。口说和开放写作有模型与自评、未计分；本组无音频。"
+    },
+    "questions": {
+      "holder": {
+        "grammar": "borrowed + direct object + from + lender，过去式正确。",
+        "meaning": "from Ben 指出物品从 Ben 那里借来；不要求判断他是否为物主。",
+        "answer": "Ben。题目问尺子借出前在谁手上。",
+        "explanation": "解析用 from Ben 指出来源，与 Cambridge 的借入方向一致。",
+        "distractors": "Mara 是借用方；“两人都没有”与从 Ben 借出矛盾。",
+        "duplicates": "旧库 v:borrow 是孤立释义和拼写；c:22:0 考 book，不考参与者。",
+        "level": "常用物品、单一事实、短过去式句，与 A2 直接信息理解相符。"
+      },
+      "perspective": {
+        "grammar": "Jo lent me the ladder 的双宾语和不规则过去式均成立。",
+        "meaning": "同一次交易，从借用人视角转换到出借人。",
+        "answer": "lent，题面指定 lend 的过去式。",
+        "explanation": "说明 Jo 的角色及过去式变化，与 Cambridge Grammar 一致。",
+        "distractors": "开放式定词型，无选项；指定词元及时间，排除 lend、lended。",
+        "duplicates": "旧库考 lend 原形或词义；本题要求保留事件并改变视角和时态形式。",
+        "level": "两句短句、熟悉物品及单个常见不规则过去式。"
+      },
+      "request": {
+        "grammar": "Can I borrow your eraser? 可用于日常请求。",
+        "meaning": "说话者请求暂时使用同伴持有的橡皮。",
+        "answer": "Can I borrow your eraser?",
+        "explanation": "问句主语是接收方，符合 borrow 的方向。",
+        "distractors": "lend 选项逆转出借方向；return 选项改为归还。",
+        "duplicates": "旧库只考释义或拼写；本题考根据角色与交际目的选请求。",
+        "level": "A2 熟悉课堂情境下的简短日常请求。"
+      },
+      "structure": {
+        "grammar": "lend + direct object + to + recipient；句尾 until 短语独立。",
+        "meaning": "you 是接受者，Friday 为借用截止日期。",
+        "answer": "to。题面明确要求表达接受方。",
+        "explanation": "解析用物品和接受者区分 to 的作用。",
+        "distractors": "开放式一词作答。for 可表示代办或受益，但不能表达这里指定的直接接受方。",
+        "duplicates": "旧课 borrow from the library 考其他目标；本题检验 lend 的接受者介词。",
+        "level": "单句、一词、透明物品与借用情境。"
+      },
+      "temporary": {
+        "grammar": "lend you my helmet 的双宾语与 until Monday 的期限表达准确。",
+        "meaning": "给出临时使用及借期到周一，没有指定星期一的准确时刻。",
+        "answer": "可暂时借用，到星期一为止。",
+        "explanation": "lend 保留暂借关系，until Monday 设定期限。",
+        "distractors": "星期一才开始与 until 相反；买下并永久保留与 lend 相反。",
+        "duplicates": "旧库对借出释义没有日期；本题考在完整情境下提取期限。",
+        "level": "对日常物品的结构简短，考常用星期和直接时间限制。"
+      }
+    }
+  },
+  "b1-unless-real-condition": {
+    "fingerprint": "36b7425a1ec9dd8f05ad0b44163fb041374b63bceca93966c4290c4555930fc7",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1，理解及重述熟悉场景中的默认安排、条件与备选步骤。",
+      "grammar": "核对 unless 的主从句、if ... not 的改写和句首条件逗号。",
+      "meaning": "明确限定为常见开放条件，避免对反事实一概作同样改写。",
+      "taskDiversity": "任务覆盖读通知、改写条件、调整句序、执行例外、辨别否定范围。",
+      "levelEvidence": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale B1 熟悉情境中的清楚标准表述，作为任务分级依据。",
+      "externalSources": "https://dictionary.cambridge.org/grammar/british-grammar/unless 及 https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other 核对义项、句子结构、标点及用法范围。",
+      "courseAlignment": "沿用语法 B1、衔接 b1-real-first-conditional。开放口说及写作附样例和自评，不计入五道。本组无媒体。"
+    },
+    "questions": {
+      "default": {
+        "grammar": "主句 will start，unless 从句用 calls。",
+        "meaning": "没来电时九点开始。",
+        "answer": "九点开始。",
+        "explanation": "明确说明触发条件未发生。",
+        "distractors": "取消与十点都无依据。",
+        "duplicates": "相近旧库 g:22:16 考动词补空，这题从通知中读计划。",
+        "level": "熟悉活动，单一条件和时间。"
+      },
+      "negative": {
+        "grammar": "if the gate isn’t locked 与题中被动结构兼容。",
+        "meaning": "把锁门这个例外转换为未锁门的条件。",
+        "answer": "isn’t；题目指定从两个形式选填。",
+        "explanation": "否定放在从句，主句保留。",
+        "distractors": "is 会反转允许使用的条件。",
+        "duplicates": "本题专测语义等价的显式改写，区别旧库 unless 后动词形式。",
+        "level": "B1 在日常安排中用两种句式表示同一条件。"
+      },
+      "form": {
+        "grammar": "句首 unless 从句后用逗号，接独立主句。",
+        "meaning": "改动位置后，走路仍是默认，公交先到是例外。",
+        "answer": "Unless the bus comes first, I’ll walk home.",
+        "explanation": "解释句首从句与主句相接。",
+        "distractors": "or 选项缺主从关系，句号选项分裂出从句片段。",
+        "duplicates": "改写了原测试从句时态的题，避免与旧库 g:22:16 测同一操作。",
+        "level": "B1 重排常见未来计划并用合适标点。"
+      },
+      "exception": {
+        "grammar": "unless it is locked 符合常见条件写法；if 从句说明替代做法。",
+        "meaning": "主门锁上时适用侧门安排。",
+        "answer": "使用侧门。",
+        "explanation": "正确将触发条件连到两句明确指示。",
+        "distractors": "使用已锁的主门与等待关闭均不符合指示。",
+        "duplicates": "旧题为火车或开始活动的动词补空；这题整合两个行动规则。",
+        "level": "在熟悉的公共场景追踪例外与备用动作。"
+      },
+      "scope": {
+        "grammar": "unless 后用 you make noise，主句 can enter。",
+        "meaning": "噪音是允许进入的例外。",
+        "answer": "You can enter unless you make noise.",
+        "explanation": "正确保留 if you don’t make noise 的语义。",
+        "distractors": "另两项把允许与保持安静的关系反转。",
+        "duplicates": "同组 negative 生成 if + 否定，本题选择 unless 并辨别主从句否定，操作方向不同。",
+        "level": "B1 处理开放条件的肯否作用域。"
+      }
+    }
+  },
+  "b1-make-progress-collocations": {
+    "fingerprint": "46933ef6a378255e5efdc5b4999fc971a05623d3986414800281a45e4f348c00",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1 任务以熟悉项目和学习反馈为场景，考察推进程度及未完成事项。",
+      "grammar": "Cambridge Grammar 证实 progress 作为进展名词不可数，常与 make 搭配。",
+      "meaning": "准确区分向目标推进与完成工作。限定词表达推进量。",
+      "taskDiversity": "全否定数量、程度理解、不可数形式、状态提取、反馈表达。",
+      "levelEvidence": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale 以 B1 熟悉主题、给出简短解释为设计依据。",
+      "externalSources": "https://dictionary.cambridge.org/grammar/british-grammar/progress 及 https://dictionary.cambridge.org/dictionary/english/progress 对照搭配、不可数和义项。",
+      "courseAlignment": "B1 搭配；与 b1-make-reach-decision、b1-have-difficulty-doing 互相衔接。口说及写作任务单独自评；本组无媒体。"
+    },
+    "questions": {
+      "verb": {
+        "grammar": "haven’t made + any + 不可数名词，at all 加强否定。",
+        "meaning": "报告完全没有进展。",
+        "answer": "any，与题设否定和 at all 搭配。",
+        "explanation": "说明 any progress at all 的否定数量意义。",
+        "distractors": "填一个限定词，无选项；some 或 much 不能在此与 at all 表达完全没有。",
+        "duplicates": "旧库 2:4 两题补 make，本题已改为限定词及全否定语境。",
+        "level": "熟悉计划、明确否定，应用常见名词搭配。"
+      },
+      "degree": {
+        "grammar": "made little progress 中 little 直接修饰不可数名词。",
+        "meaning": "第一小时只有很少进展。",
+        "answer": "进展很少。",
+        "explanation": "用 little 的数量义解释。",
+        "distractors": "明显进展或完成全部均不等同很少进展。",
+        "duplicates": "旧库补动词，不判断 little 所描述的程度。",
+        "level": "短句结合程度和常用时间短语。"
+      },
+      "countability": {
+        "grammar": "some progress 与此义不可数用法相符。",
+        "meaning": "用不定量表达取得一些进展。",
+        "answer": "We made some progress.",
+        "explanation": "解释 some 的合法性及一般不可数用法。",
+        "distractors": "a progress、several progresses 在题设义下不可用。",
+        "duplicates": "区别旧库补动词及本组全否定；这里辨认肯定式数量搭配。",
+        "level": "以常见名词在单句中辨别量词形式。"
+      },
+      "status": {
+        "grammar": "现在完成式 made 和 have to plant 标明既有进展与后续任务。",
+        "meaning": "项目推进了，但还没完成植树。",
+        "answer": "有明显进展，树还未种。",
+        "explanation": "两分句分别提供进展及未完成动作。",
+        "distractors": "完全没进展和已经种完分别被前后分句排除。",
+        "duplicates": "与旧题词汇填空不同，考两句信息合成和状态判断。",
+        "level": "熟悉项目，两项事实可以直接从句中得出。"
+      },
+      "advice": {
+        "grammar": "even though 引出仍需查词的让步。",
+        "meaning": "进步与仍需帮助可以同时成立。",
+        "answer": "You’ve made progress, even though you still need a dictionary sometimes.",
+        "explanation": "阅读量改善与查词需求共同界定阶段。",
+        "distractors": "无进展和已掌握所有所需词都不符合题设。",
+        "duplicates": "同组 status 读项目状态，本题把情境中的能力变化转换为恰当反馈。",
+        "level": "学习情境中用简短反馈表达进步及限制。"
+      }
+    }
+  },
+  "b1plus-meet-miss-extend-deadline": {
+    "fingerprint": "8ce090a3824e9c0284fe476b14308ee2967c59261f891868b46a4ba511c27427",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B2，依据 Cambridge 对 deadline 的 B2 标记；项目状态辨析中综合截止、变更和提交。",
+      "grammar": "核对 meet/miss/extend a deadline，过去式，以及 to 加新时点的结构。",
+      "meaning": "明确延期申请和批准、原期限与改期、实际提交时间三个维度。",
+      "taskDiversity": "比较时刻、补语填空、确认改期方向、判断审批效力、理解迟交且最终送出。",
+      "levelEvidence": "https://dictionary.cambridge.org/dictionary/learner-english/deadline B2；https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale 用于任务层级基准。",
+      "externalSources": "https://dictionary.cambridge.org/dictionary/english/deadline 及 https://dictionary.cambridge.org/dictionary/english/extension 核对三个搭配和延期名词。",
+      "courseAlignment": "归入 B2 搭配，保留原知识点及子题 ID；关联请求延期与礼貌跟进。口说和开放写作另外自评。无媒体。"
+    },
+    "questions": {
+      "completed": {
+        "grammar": "met、missed、extended 均在句法上适用于过去叙述。",
+        "meaning": "早于截止时刻提交表示按期。",
+        "answer": "The group met the deadline.",
+        "explanation": "16:45 早于同日 17:00，故使用 met。",
+        "distractors": "missed 表示未按期；extended 额外断言日期修改。",
+        "duplicates": "旧题 2:21:7 是搭配填空；本题用明确时刻判定提交状态。",
+        "level": "B2 目标搭配的事实判断，题面为基础应用。"
+      },
+      "form": {
+        "grammar": "extend the deadline to + 新截止时点。",
+        "meaning": "Friday 被指定为新截止日而非延长时长。",
+        "answer": "to。",
+        "explanation": "题面限定使用 t 开头的介词；to Friday 是新的日期，by two days 指延长的时长。",
+        "distractors": "一词生成，指定 t 开头排除 until；明确 Friday 是新的截止日排除表示执行时间的填法。",
+        "duplicates": "旧题 2:21:7 填 extend；本题辨认期限变动的补语。",
+        "level": "B2 项目状态搭配与补语对照。"
+      },
+      "change": {
+        "grammar": "extended ... to Friday 语法与叙述时间一致。",
+        "meaning": "同周周二移到周五是将期限推后。",
+        "answer": "The manager extended the deadline to Friday.",
+        "explanation": "实际宣布变更与按期交付不同。",
+        "distractors": "met 表示完成；shortened 与日期方向相反。",
+        "duplicates": "旧题补动词，本题对照两个日期及变更人意图。",
+        "level": "B2 搭配的项目情境应用。"
+      },
+      "pending": {
+        "grammar": "现在完成式说明请求尚未获批，stands 则明确截止日仍有效。",
+        "meaning": "提出请求与获得批准属于两个阶段。",
+        "answer": "原期限还有效。",
+        "explanation": "原文明确写 Friday deadline stands。",
+        "distractors": "批准与取消均与原文矛盾。",
+        "duplicates": "b1-ask-for-more-time 考提出申请；本题考现行规则及批准状态。",
+        "level": "B2 搭配在协作沟通中区分请求和授权。"
+      },
+      "diagnose": {
+        "grammar": "missed 与 sent 均为一般过去时；but 连接迟交及后来送出。",
+        "meaning": "错过截止后最终仍有交付。",
+        "answer": "报告最终送出，但没有按时交。",
+        "explanation": "missed 判定未按期，next morning 给出之后的提交。",
+        "distractors": "原文既不支持准时重送，也未宣布延期。",
+        "duplicates": "旧题练 meet 或 extend，本题考 miss 与后续交付的逻辑。",
+        "level": "B2 搭配用于理解让步式项目状态。"
+      }
+    }
+  },
+  "b2-historic-or-historical": {
+    "fingerprint": "bf91402328c7e977faf906ff96c5dd4c49211a2bedd7f82dc8cc459b3d852bdb",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B2 课内分级，辨认报道、档案和编辑中的词义强度并保持准确。",
+      "grammar": "核对形容词作定语、档案标签和改写用语，保留自然搭配。",
+      "meaning": "historic 表示重要或可能具有历史重要性；historical 表达与过去有关。",
+      "taskDiversity": "评价义识别、档案标签、语境产出、双词对照、删除不当评价。",
+      "levelEvidence": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale B2 课程任务依据，子题认知负担有梯度。",
+      "externalSources": "https://dictionary.cambridge.org/grammar/british-grammar/historic-or-historical 明确两个近形词的义项边界。",
+      "courseAlignment": "B2 词汇与多义，关联 b2-read-claim-versus-measure 的证据与评价辨别。口说和写作另行自评；本组无音频。"
+    },
+    "questions": {
+      "importance": {
+        "grammar": "historic 位于 vote 前作定语，冒号引出依据。",
+        "meaning": "赋予居民市长选举权，体现事件的重要性。",
+        "answer": "这次投票有重大历史意义。",
+        "explanation": "有具体影响，不是单凭年代判断。",
+        "distractors": "没有信息说档案缺失或事件发生于久远过去。",
+        "duplicates": "旧库 v:preserve 的释义选项出现 historical，仅属附带词，无同目标题。",
+        "level": "B2 识别一篇简短新闻中带评价色彩的近形词。"
+      },
+      "topic": {
+        "grammar": "Historical population data 是可用的名词短语标签。",
+        "meaning": "历史人口数据，仅说明数据的时间范围。",
+        "answer": "Historical population data。",
+        "explanation": "档案对象与过去有关而无需评价重大意义。",
+        "distractors": "historic victory 不是资料标签；forecast 指预测而非过去资料。",
+        "duplicates": "题型为档案标签选择，既有资源未发现相同两词辨析。",
+        "level": "B2 按说明目的选择中性词。"
+      },
+      "spelling": {
+        "grammar": "空格修饰 rainfall data，需要 history 的形容词。",
+        "meaning": "档案记录用于往年对比，不表示数据在历史上特别重要。",
+        "answer": "historical。",
+        "explanation": "词义选择依据时间范围和比较用途。",
+        "distractors": "开放填空；historic 会引入题干明确排除的重大意义。",
+        "duplicates": "不同于本组标签识别，这题无选项并利用跨年度对比推断。",
+        "level": "B2 在短研究语境中主动选择近形词。"
+      },
+      "contrast": {
+        "grammar": "两个形容词分别修饰 records 和 agreement。",
+        "meaning": "资料的时间属性与协议的重要性是两件事。",
+        "answer": "档案与过去有关，协议具有历史意义。",
+        "explanation": "分别解释两处重叠词根产生的不同意义。",
+        "distractors": "其余选项交换评价对象或虚构相同年份。",
+        "duplicates": "在同一句中对照两种义项，不同于单个词义识别。",
+        "level": "B2 追踪两个相似形容词对不同所指的影响。"
+      },
+      "edit": {
+        "grammar": "Call them receipts from that period 是自然的编辑建议。",
+        "meaning": "仅保留收据的年代信息，删除重大价值的暗示。",
+        "answer": "Call them receipts from that period.",
+        "explanation": "直接交代时期可准确传达原意。",
+        "distractors": "旧不代表重要；未来购买会改变时间方向。",
+        "duplicates": "既有课未发现同目标题；本组另题选档案标签，本题删除不当评价。",
+        "level": "B2 识别报道中的过度评价并选择中性改写。"
+      }
+    }
+  },
+  "b1-charge-price-or-power": {
+    "fingerprint": "e8020997bf108de1d67f5863d7d94785480d35aaadb216929860f71a8e36fd29",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B2 混合词义组，保留 B1 收费义作为铺垫；B2 要求读出充电义并和收费义同时区分。",
+      "grammar": "核对 charge someone an amount for a service、charge a battery、a charge for a service。",
+      "meaning": "收费名词及动词与充电名词及动词按金额、用途及句法区分。",
+      "taskDiversity": "比较收费、读设备指引、识别票据、填收费补语、同句消歧。",
+      "levelEvidence": "https://dictionary.cambridge.org/dictionary/learner-english/charge 收费名词和动词 B1、充电动词 B2。",
+      "externalSources": "https://dictionary.cambridge.org/dictionary/english/charge 及 https://dictionary.cambridge.org/dictionary/learner-english/charge 对照词义和补语。",
+      "courseAlignment": "B2 词汇与多义；关联付费语境和服务条件阅读。保留原 ID，口说和写作另行自评，无音频。"
+    },
+    "questions": {
+      "price": {
+        "grammar": "charge £6 for + 服务为正常补语；free 和 nothing 都可描述零费用。",
+        "meaning": "比较相同服务而非只看两个金额。",
+        "answer": "只比较配送费用，B 店更便宜。",
+        "explanation": "A 配送收费、B 配送免费；其余费用另算。",
+        "distractors": "两错项对调服务费用或误认为 A 两项均免费。",
+        "duplicates": "旧题 c:12 也是配送费词义；本题改为跨商家比较同一项目。",
+        "level": "B1 常用收费用法在 B2 双义组内作热身。"
+      },
+      "battery": {
+        "grammar": "a full charge 是充电名词短语；arrives with 引出设备状态。",
+        "meaning": "电池为空，需先充电才能用。",
+        "answer": "先为手电筒充电。",
+        "explanation": "用 takes two hours 和 empty battery 区分电量和金钱。",
+        "distractors": "两小时不是金额；空电池不必先放电。",
+        "duplicates": "旧题 c:21:6 考动词释义；本题整合名词用法与说明指引。",
+        "level": "B2 词义，结合两句设备说明采取行动。"
+      },
+      "noun": {
+        "grammar": "delivery 作名词修饰 charge；三笔金额的标签易对应。",
+        "meaning": "从明细中找出配送的收费额。",
+        "answer": "£3。",
+        "explanation": "只取配送，排除袋子及合计。",
+        "distractors": "£1 对应袋子；£4 为合计。",
+        "duplicates": "与 c:12 单句选词义不同，本题读取收据条目。",
+        "level": "B1 费用名词，作为双义辨析的具体任务。"
+      },
+      "collocate": {
+        "grammar": "charges £8 for fitting 使用 for 引出收费理由和服务。",
+        "meaning": "新电池安装是服务，£8 是金额。",
+        "answer": "for。",
+        "explanation": "把金额与服务相连的是 for。",
+        "distractors": "一词作答；to fitting 此处不构成所需的介词补语。",
+        "duplicates": "移除同旧库 c:21:6 手机充电高度近似的填空，改查收费补语。",
+        "level": "熟悉付费情境的 B1 搭配应用。"
+      },
+      "two-senses": {
+        "grammar": "charge someone to do something 与 charge a battery 可嵌套。",
+        "meaning": "只说明充电动作免费，对自行车价格没有说明。",
+        "answer": "给自行车电池充电免费。",
+        "explanation": "两个 charge 依宾语和句法分别解读。",
+        "distractors": "禁止充电与车辆免费均无根据，付费与否也被倒置。",
+        "duplicates": "旧库分开考义项，本题在同一结构同时读取两个义项。",
+        "level": "B2 语义切换及两个宾语范围判断。"
+      }
+    }
+  },
+  "b1-afford-cost-and-risk": {
+    "fingerprint": "989f91f91c8effb90b4dcfc667bb34d36e87499d5ba57138850fa499a65970ac",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1，常用义有 Cambridge 的 B1 标记；在熟悉购买及出行情境中判断后果。",
+      "grammar": "afford 接名词、代词或 to 不定式；核对省略对比结构。",
+      "meaning": "预算、时间余量或可承受后果，依据上下文决定。",
+      "taskDiversity": "预算释意、识别后果、补语生成、费用范围及行动决定。",
+      "levelEvidence": "https://dictionary.cambridge.org/dictionary/learner-english/afford 的 B1 常用义；https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale 对照 B1 解释计划及原因。",
+      "externalSources": "https://dictionary.cambridge.org/dictionary/english/afford 和 https://dictionary.cambridge.org/dictionary/learner-english/afford，后者列出没有造成问题及承担风险的用法。",
+      "courseAlignment": "B1 词汇与多义；互联困难表达和 charge 的费用场景。口说和开放写作自评另计；无音频。"
+    },
+    "questions": {
+      "money": {
+        "grammar": "can’t afford it 用代词宾语，this month 限定预算时间。",
+        "meaning": "衣服价格超出本月可支配金额。",
+        "answer": "The coat costs more than the speaker can spend.",
+        "explanation": "afford 在购买语境里表示支付能力。",
+        "distractors": "工作规定和商店未来售卖时机无依据。",
+        "duplicates": "旧库 v:afford 有孤立义项；此题读出 this month 中的预算限制。",
+        "level": "Cambridge B1，常见购物场景短句。"
+      },
+      "risk": {
+        "grammar": "afford to miss 及 It’s our only chance 的结构正确。",
+        "meaning": "错过电话后将失去唯一解释机会。",
+        "answer": "错过就失去解释延误的机会。",
+        "explanation": "第二句提供直接的后果证据。",
+        "distractors": "未说明接听费用或铃声音量。",
+        "duplicates": "旧库未考明示后果，也不必根据连续两句判断。",
+        "level": "B1 在熟悉协作情境整合两句意义。"
+      },
+      "pattern": {
+        "grammar": "afford to replace 中 to 引导不定式。",
+        "meaning": "询问是否承担得起更换费用。",
+        "answer": "to。",
+        "explanation": "afford 后如接动词，常用 to 不定式。",
+        "distractors": "只补一个词，to 是所需不定式标记。",
+        "duplicates": "旧库要求输入 afford，未训练它所选择的补语。",
+        "level": "B1 的单词级句法应用。"
+      },
+      "contrast": {
+        "grammar": "but not the labour 可理解为省略 but we can’t afford the labour。",
+        "meaning": "零件费能付，人工费不能付。",
+        "answer": "零件费用。",
+        "explanation": "but not 指出被排除的项目。",
+        "distractors": "人工费与两项均可支付都与对比冲突。",
+        "duplicates": "不同于旧库孤立释义，本题要追踪两项费用和省略。",
+        "level": "B1 在维修预算情境识别对比范围。"
+      },
+      "paraphrase": {
+        "grammar": "afford either ticket 和 can’t afford to miss 结构均正确。",
+        "meaning": "车票可负担，接驳风险促使选早班车。",
+        "answer": "We can afford either ticket, but we can’t afford to miss the connection. Let’s take the earlier bus.",
+        "explanation": "保留预算与风险的区别，并得出具体安排。",
+        "distractors": "其余选项误称买不起，或给出不符合题目的安排。",
+        "duplicates": "与风险题只识别后果不同，这一题在权衡两类因素后选行动。",
+        "level": "B1 熟悉出行情境中用简单英语说明问题和理由。"
+      }
+    }
+  },
+  "a2plus-look-up-information": {
+    "fingerprint": "ac3c52b153b32b41ffa3b35fb36e5e8ed1e466b66c35006c2cf6b8c10ee44f1f",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1：Cambridge 查询义词条为 B1，任务要求用日常信息源并按语境区分两义。",
+      "grammar": "名词可在小品词前后；普通人称代词放在动词和小品词之间。",
+      "meaning": "区分抬头和从资料源检索信息；按情境处理寻找物品。",
+      "taskDiversity": "信息释义、代词改写、主动回忆小品词、字面义、行动和信息源匹配。",
+      "levelEvidence": "https://dictionary.cambridge.org/us/dictionary/english/look-up 明标查询义 B1。",
+      "externalSources": "https://dictionary.cambridge.org/us/dictionary/english/look-up 与 https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs 对照词义及词序；https://dictionary.cambridge.org/grammar/british-grammar/look 对照字面方向义。",
+      "courseAlignment": "B1 片语动词，保留原 IDs；与 a2-pick-up、a2-look-after-someone 衔接。口说及写作另行自评，本组无音频。"
+    },
+    "questions": {
+      "meaning": {
+        "grammar": "looked + the address + up 保留可分离词序；on a map 标来源。",
+        "meaning": "地址是查找信息，地图是信息来源。",
+        "answer": "在地图上查询地址。",
+        "explanation": "宾语和介词短语共同支持查询义。",
+        "distractors": "抬头及书写地址均无文本依据。",
+        "duplicates": "旧课程未见同义级题；近邻 pick up、look after 的目标词不同。",
+        "level": "B1 基于短句理解常见查询义。"
+      },
+      "order": {
+        "grammar": "命令句用动词原形，代词置于 look 和 up 中间。",
+        "meaning": "仍是查询先前提及的邮编。",
+        "answer": "Look it up.",
+        "explanation": "英语片语动词的代词宾语位置正确。",
+        "distractors": "Look up it 代词位置错；It look up 无有效命令语序。",
+        "duplicates": "已有课程用其他片语动词练词序，本题迁移到查询义并保持新 ID。",
+        "level": "B1 对常用可分离片语动词进行受控改写。"
+      },
+      "particle": {
+        "grammar": "looked it up online 可成立。",
+        "meaning": "在线查办公室电话号码。",
+        "answer": "up。",
+        "explanation": "up 构成查资料含义。",
+        "distractors": "一词填空，查询义排除仅表四处查看的 around。",
+        "duplicates": "不同于 order 改写代词位置，本题从语境回忆小品词。",
+        "level": "B1 日常查号场景中使用查询义。"
+      },
+      "physical": {
+        "grammar": "looked up 无信息宾语；when 从句配合 overhead 提供线索。",
+        "meaning": "鸟在上方，孩子抬头看。",
+        "answer": "抬头看。",
+        "explanation": "根据朝向和无资料宾语区别字面义与查询义。",
+        "distractors": "查资料及寻找失鸟均无证据。",
+        "duplicates": "旧库和相邻课程未出现同目标考法；本题专考字面义。",
+        "level": "B1 上下文辨别短语含义，字面义作对比。"
+      },
+      "task": {
+        "grammar": "look up the opening hours on the website 的宾语和来源位置正确。",
+        "meaning": "具体需求是在线查营业时间。",
+        "answer": "Let’s look up the opening hours on the website.",
+        "explanation": "同时满足营业时间及网站两个信息。",
+        "distractors": "查地址虽用 look up 却是另一类信息；找纸本未利用现成官网。",
+        "duplicates": "旧库没有该行动匹配；同组 meaning 识别已发生动作，这题选择下一步。",
+        "level": "B1 熟悉服务场景的实用信息检索。"
+      }
+    }
+  },
+  "b1-depend-on-condition": {
+    "fingerprint": "bd9933b3aea4e4a2fbc7fb524b1aab31f21883c176db8f94bbbdc93485c0dc05",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1，Cambridge 将取决义与 It depends 都标 B1，任务为明确的日常决定。",
+      "grammar": "depend on 可接名词及 whether/when 分句，语法注释保留 depend upon 变体。",
+      "meaning": "条件影响结果，表达本身不确认结果。区别条件的方向。",
+      "taskDiversity": "因素提取、关系改写、结果未定推断、间接问句语序、追问。",
+      "levelEvidence": "https://dictionary.cambridge.org/dictionary/english/depend 的 B1 标记。",
+      "externalSources": "https://dictionary.cambridge.org/dictionary/english/depend，核对条件义、It depends 与从句例；https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech 对照间接问句陈述语序。",
+      "courseAlignment": "B1 介词；延续 unless 的条件判断及 responsible for 的介词形式。保留原 ID。口说写作单独自评；无媒体。"
+    },
+    "questions": {
+      "factor": {
+        "grammar": "第三人称单数 price 接 depends；on 引出名词短语。",
+        "meaning": "价格由人数影响。",
+        "answer": "来宾人数。",
+        "explanation": "on 后给出人数这个决定因素。",
+        "distractors": "到场时间和会场地址是同一场景中无依据的变量。",
+        "duplicates": "旧库 3:4 考介词填空，不考在服务场景提取条件。",
+        "level": "B1 可理解短日常报价及其决定因素。"
+      },
+      "particle": {
+        "grammar": "depends on 与 affects 都自然，which room we choose 是间接问句。",
+        "meaning": "组员人数影响选房，因果方向不可互换。",
+        "answer": "The group size affects which room we choose.",
+        "explanation": "说明 on 两侧的语义角色。",
+        "distractors": "倒置关系及声明二者无关均与原句不同。",
+        "duplicates": "移除接近旧库 3:4 的 on 填空，改为主动关系重述。",
+        "level": "B1 通过同义改写辨认一条日常条件。"
+      },
+      "open": {
+        "grammar": "on whether + 陈述式词序。",
+        "meaning": "有空与否会影响决定，但结果没给出。",
+        "answer": "场地是否有空会影响决定。",
+        "explanation": "whether 保留两种可能，不宣布任何结果。",
+        "distractors": "有空或关闭的断言都不是原句结论。",
+        "duplicates": "与 c2-conditional-obligations 的复合准入要求不同，本题区分条件与结果。",
+        "level": "B1 熟悉活动中的不确定状态。"
+      },
+      "order": {
+        "grammar": "介词 on 正确；when 从句内 coach 在 arrives 前。",
+        "meaning": "大巴抵达时间决定出发时间。",
+        "answer": "It depends on when the coach arrives.",
+        "explanation": "明确 on 与嵌入问句词序。",
+        "distractors": "does 倒装是直接问句格式；at 不能替代此处的 on。",
+        "duplicates": "旧库只考 on，此处还须把间接问句与直接问句区分。",
+        "level": "B1 熟悉交通情境内的简短嵌入式问句。"
+      },
+      "follow-up": {
+        "grammar": "主问句 does + depend，疑问词 what 与句末 on 对应。",
+        "meaning": "要求说出尚未提及的影响因素。",
+        "answer": "What does it depend on?",
+        "explanation": "用 what 询问因素而非状态或习惯。",
+        "distractors": "是否预订及是否每周发生不回答决定因素。",
+        "duplicates": "既有题 3:4 无会话追问，也未要求理解 It depends 单独作答。",
+        "level": "B1 简短对话中请求澄清。"
+      }
+    }
+  },
+  "b1-able-suffix-practical-properties": {
+    "fingerprint": "ae3cf69b86abb5940a6259d78061f8ddd7ccea68b89a91b7e44a904ab21a435b",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1 课内任务级别，以常见商品或表单说明解释特性和限制。",
+      "grammar": "确认 -able 构成形容词，可置于名词前或 be 后；区分被动发生时相。",
+      "meaning": "本组限定 can be 义，注明该后缀也可有 worth being 等义。",
+      "taskDiversity": "属性释义、拼写生成、标签限制、状态辨析、功能应用。",
+      "levelEvidence": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale 中 B1 熟悉事务的清晰文字。该等级是任务级别，未宣称后缀整体有官方分级。",
+      "externalSources": "https://dictionary.cambridge.org/dictionary/english/able 的后缀 Can be / Worth being，以及 https://dictionary.cambridge.org/dictionary/english/washable 和 https://dictionary.cambridge.org/dictionary/english/adjustable。",
+      "courseAlignment": "B1 构词；关联现有形容词与名词派生课。口说和写作另行自评；无媒体。"
+    },
+    "questions": {
+      "gloss": {
+        "grammar": "adjustable 用作 strap 的定语；尺寸范围进一步限定可调节的维度。",
+        "meaning": "肩带长度可变。",
+        "answer": "A strap that can be changed to a different length.",
+        "explanation": "形容词显示可调整，数字标明是长度。",
+        "distractors": "每天换带及已移除不在标签所指范围。",
+        "duplicates": "旧库和课程未命中 adjustable 等例词；相邻词缀课目标另异。",
+        "level": "B1 商品标签中的直观语义匹配。"
+      },
+      "formation": {
+        "grammar": "refill + -able 拼作 refillable，末尾双 l 保留。",
+        "meaning": "可重新装满。",
+        "answer": "refillable。",
+        "explanation": "用词根加后缀说明拼写。",
+        "distractors": "指定词根及后缀，无多项干扰；refilable 丢失一个 l。",
+        "duplicates": "不同于其他词缀课及本组阅读练习，本题要求生成词形。",
+        "level": "B1，熟悉物件对应可预测派生。"
+      },
+      "boundary": {
+        "grammar": "Washable by hand only 是可接受的标签省略形式。",
+        "meaning": "允许手洗，没有许可机洗。",
+        "answer": "可以手洗。",
+        "explanation": "手洗仅由 by hand only 说明；washable 给出可行属性。",
+        "distractors": "允许所有机洗及不能用水均与原句冲突。",
+        "duplicates": "与相邻课程的可选/禁止练习不是同词同题；本题依据实际标签限制。",
+        "level": "B1 将标签用语用于条件判断。"
+      },
+      "contrast": {
+        "grammar": "is washable 表属性，has been washed 和 is being washed 有明确动作时相。",
+        "meaning": "只确定可洗，没有确认洗过。",
+        "answer": "The cover is washable.",
+        "explanation": "区分形容词、完成体被动与正在发生的被动。",
+        "distractors": "已洗和正在洗都超出已知信息。",
+        "duplicates": "同组 boundary 判断方式限制，这题专考属性和实际动作。",
+        "level": "B1 短句中区分可洗与洗过。"
+      },
+      "transfer": {
+        "grammar": "printable 作表语，but 后被动 are accepted 写明在线也可。",
+        "meaning": "无需打印机仍可通过网上提交。",
+        "answer": "在线提交。",
+        "explanation": "词缀说明可打印，情境明示另一种可行办法。",
+        "distractors": "两个错项把可选项误解为硬性条件。",
+        "duplicates": "迁移到 printable，要求结合两句功能选择行动，非单一后缀释义。",
+        "level": "B1 在简短流程说明中获取行动依据。"
+      }
+    }
+  },
+  "b1-success-word-family": {
+    "fingerprint": "280669c869def9c45b5e6f2e7443da168b62a79fd85f6f98f27e092cefe82cb4",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1：Cambridge 的 achieve 意义下 succeed 为 B1，任务使用熟悉的活动完成情境。",
+      "grammar": "核对四种词类，succeed in + -ing，抽象不可数 success 与 a success 的区分。",
+      "meaning": "achievement 的词族，聚焦成果义及具体成功事件。",
+      "taskDiversity": "形容词识别、副词生成、名词释义、补语辨别、跨句可数性。",
+      "levelEvidence": "https://dictionary.cambridge.org/dictionary/english/succeed 的 B1 义项，四词族为课内任务分级。",
+      "externalSources": "https://dictionary.cambridge.org/dictionary/english/succeed、https://dictionary.cambridge.org/dictionary/english/success、https://dictionary.cambridge.org/dictionary/english/successful、https://dictionary.cambridge.org/dictionary/english/successfully。",
+      "courseAlignment": "B1 构词；与 -able 词缀和描述进展的搭配关联。保留原 ID，录音与写作开放任务不计分；无题目媒体。"
+    },
+    "questions": {
+      "adjective": {
+        "grammar": "形容词 successful 位于名词 trial 前。",
+        "meaning": "一次成功的试行。",
+        "answer": "a successful trial。",
+        "explanation": "按名词前的位置识别所需词类。",
+        "distractors": "successfully 是副词，succeed 是动词。",
+        "duplicates": "旧题 v:successful 考释义、拼写；本题对照三个词类。",
+        "level": "B1 熟悉项目评估用语及简单派生。"
+      },
+      "adverb": {
+        "grammar": "副词 successfully 修饰 moved，可在动词前。",
+        "meaning": "成功完成迁移。",
+        "answer": "successfully。",
+        "explanation": "把动作的结果与所需副词相连。",
+        "distractors": "指定 successful 的副词形式，排除未派生形式。",
+        "duplicates": "旧库 successful 孤立拼写，不考它的副词。",
+        "level": "B1 从已知形容词生成常用副词。"
+      },
+      "noun": {
+        "grammar": "a success 是常见表语名词短语。",
+        "meaning": "工作坊办得好。",
+        "answer": "The workshop went well.",
+        "explanation": "用具体成功实例解读句意。",
+        "distractors": "取消及尚未开始均与评价相反。",
+        "duplicates": "c:22:25 中 success 仅是语境，考的是 key；这里考可数义。",
+        "level": "B1 日常活动的简短结果评价。"
+      },
+      "complement": {
+        "grammar": "succeeded 用作过去式谓语，in 后为 opening。",
+        "meaning": "确实打开了保险柜。",
+        "answer": "They succeeded in opening the safe.",
+        "explanation": "检查词性及介词后补语。",
+        "distractors": "in open 补语形式错；They success 缺谓语。",
+        "duplicates": "旧题 3:21:17 检查 in；本题固定 in 后检验 -ing，同时对比名词与动词。",
+        "level": "B1 在短过去式情境检验常见补语。"
+      },
+      "edit": {
+        "grammar": "普通抽象义 Success 不加冠词；具体成功事件可用 a success。",
+        "meaning": "先泛指，再评价一个具体活动。",
+        "answer": "Success takes practice. The workshop was a success.",
+        "explanation": "区分抽象义与具体实例，不仅判断单个形容词。",
+        "distractors": "a successfully 缺名词，a successful 在句中同样缺中心名词。",
+        "duplicates": "移除曾与 adverb 重叠的改错题；区别 noun 释义识别，本题要求跨句选择用法。",
+        "level": "B1 在两句短评中比较可数与不可数用法。"
+      }
+    }
+  },
+  "a2plus-actually-or-currently": {
+    "fingerprint": "4ac6dafbe1474b35f215d25269ada3f407bb1528b164e8ac7ba8952d66a46bf7",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B2，currently 和 actually 的纠正义由 Cambridge 标 B2；综合考查与 B1 反预期义。",
+      "grammar": "核对时间副词在谓语中的位置、前置 actually 的标点和 current 的派生。",
+      "meaning": "目前状态限定时间，更正及反预期用法 对应事实或前提。",
+      "taskDiversity": "时间范围推断、交际更正、派生词产出、反预期解释、按目的选告示。",
+      "levelEvidence": "https://dictionary.cambridge.org/dictionary/english/currently 与 https://dictionary.cambridge.org/us/dictionary/english/actually 标示对应词义等级。",
+      "externalSources": "https://dictionary.cambridge.org/dictionary/english/currently 与 https://dictionary.cambridge.org/us/dictionary/english/actually 明确用法、等级及不表示时间的区别。",
+      "courseAlignment": "B2 词汇与多义，关联 available 与中性跟进，既有 ID 全保留。开放口说和写作另行自评；无题目媒体。"
+    },
+    "questions": {
+      "time": {
+        "grammar": "currently 修饰 closed，语序自然。",
+        "meaning": "只说明现况，不交代持续时间或重开安排。",
+        "answer": "告示说咖啡厅现在关闭，未交代何时恢复营业。",
+        "explanation": "时间副词限制断言的范围。",
+        "distractors": "永久关闭或明天开放均追加未经说明的时间信息。",
+        "duplicates": "旧库没有目标副词题；现有开门告示另考直接规则。",
+        "level": "B2 目标词在简明通知中的范围推断。"
+      },
+      "correction": {
+        "grammar": "Actually 前置，逗号后为明确的陈述句。",
+        "meaning": "运动中心更正了对方误以为在图书馆任职的说法。",
+        "answer": "纠正工作地点。",
+        "explanation": "前后两地点不同，引出更正意图。",
+        "distractors": "文本没有提到下班，也没询问对方的地点。",
+        "duplicates": "未找到目标副词现有题；考对话更正行为而非直接翻译。",
+        "level": "B2 Cambridge 的纠正用法。"
+      },
+      "recall": {
+        "grammar": "current 加 -ly，放在 is 与 closed 之间可成立。",
+        "meaning": "目前停业检修。",
+        "answer": "currently。",
+        "explanation": "当前时间由 currently 标记。",
+        "distractors": "指定词根及词性，开放填空只有对应派生形式。",
+        "duplicates": "旧库无同词输入；本题也不同于同组现况推断。",
+        "level": "B2 目标词的受控产出。"
+      },
+      "surprise": {
+        "grammar": "过去式 expected 和 was 保持一致，actually 可在 quite easy 前。",
+        "meaning": "实际难度低于预期。",
+        "answer": "实际难度比预想低。",
+        "explanation": "对照 hard 与 quite easy 加强反差。",
+        "distractors": "测试未举行和结果不可查看皆不成立。",
+        "duplicates": "与 correction 的交际修复不同，这里是叙述者实际结果与预期相反。",
+        "level": "Cambridge B1 反预期义，在 B2 混合组作对照。"
+      },
+      "edit": {
+        "grammar": "Three bikes are currently available 主谓一致、副词位置自然。",
+        "meaning": "只陈述目前可借三辆。",
+        "answer": "Three bikes are currently available.",
+        "explanation": "用 currently 和 yesterday、usually 比较时间范围。",
+        "distractors": "昨天和通常都不能准确表达题设的现在。",
+        "duplicates": "要求按告示意图选择文案，区别同组 time 的含义推断。",
+        "level": "B2 按沟通目的选择现状用语。"
+      }
+    }
+  },
+  "a2plus-ful-and-less-meaning": {
+    "fingerprint": "c3bedc04cbc2699cbade2e7caaefbf02f8d7ccea4012bd2da14e349025e149b1",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B2 核心词 harmful / harmless 有词典 B2 标记；低难度拼写是同组铺垫。",
+      "grammar": "核对 -ful 与 -less 的常用派生、形容词位置及拼写。",
+      "meaning": "以有害、无害以及有用、无用说明有和缺少特征；注重上下文及适用范围。",
+      "taskDiversity": "释义、拼写、结果选词、常用词核验、对照两个用途。",
+      "levelEvidence": "https://dictionary.cambridge.org/us/dictionary/english/harmful 与 https://dictionary.cambridge.org/us/dictionary/english/harmless 标为 B2。",
+      "externalSources": "https://dictionary.cambridge.org/grammar/british-grammar/suffixes 例证词形，Cambridge harmful/harmless 词条对照语义。",
+      "courseAlignment": "B2 构词，连接已有 A2 否定前缀与更具体的构词课。所有 ID 保留，开放技能练习独立自评，无媒体。"
+    },
+    "questions": {
+      "gloss": {
+        "grammar": "harmless 是表语形容词，to people 确定受影响对象。",
+        "meaning": "对人无害或不太可能伤害人。",
+        "answer": "They are not likely to hurt people.",
+        "explanation": "harm 与 -less 共同给出没有或缺乏危害的含义。",
+        "distractors": "难找及饥饿均不涉及危害。",
+        "duplicates": "既有 helpful 礼貌句不考派生词义；旧库无 harmless 同目标题。",
+        "level": "Cambridge harmless B2，英文释义匹配。"
+      },
+      "spelling": {
+        "grammar": "help + -ful 组成 helpful；后缀单 l。",
+        "meaning": "有帮助的。",
+        "answer": "helpful。",
+        "explanation": "形容词后缀以一个 l 拼写。",
+        "distractors": "无选项，指定词根和后缀；helpfull 拼错。",
+        "duplicates": "现有 a1-get-someones-attention 只用 helpful 作背景，考 Thank。",
+        "level": "较基础的拼写作为 B2 对照组铺垫。"
+      },
+      "context": {
+        "grammar": "The noise was harmful 是自然的过去式描述。",
+        "meaning": "听力损伤支持有害。",
+        "answer": "The noise was harmful.",
+        "explanation": "将已经发生的损伤与 harmful 对应。",
+        "distractors": "harmless 与损伤冲突；helpful 未表达有害。",
+        "duplicates": "与 gloss 的英文释义不同，本题根据实际结果选择派生形式。",
+        "level": "Cambridge harmful B2，用后果判定恰当词。"
+      },
+      "limit": {
+        "grammar": "became homeless 使用合法的表语形容词。",
+        "meaning": "变得没有家。",
+        "answer": "They became homeless.",
+        "explanation": "实际常用派生词，不依赖机械地成对造词。",
+        "distractors": "homeful 不是所需常用词，harmful 则是其他词根。",
+        "duplicates": "旧库无 homeless 目标题，本题考常用词形的边界。",
+        "level": "B2 对常见后缀进行词汇判断。"
+      },
+      "infer": {
+        "grammar": "两个 for + -ing 分别明确评价用途。",
+        "meaning": "能问偏好，不代表能统计实际人数。",
+        "answer": "问卷能提供路线偏好，不能用来统计实际出行人数。",
+        "explanation": "分别计算 useful 与 useless 的语义范围。",
+        "distractors": "两个错项将有用范围取消或扩大。",
+        "duplicates": "与旧版词义填空不同，结合两个用途判定描述；与研究证据阅读课的目标不同。",
+        "level": "B2 在带转折的句子中区分形容词的范围。"
+      }
+    }
+  },
+  "a2-present-agreement-head-noun": {
+    "fingerprint": "36982f82ca2f932ac946d015eb3fb953365b0f2d3eb2d00447f445810bd8f7cd",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "A2 课内级别，熟悉身边物品、位置、固定日程，仅一层介词短语。",
+      "grammar": "主语的数控制有限动词，组内仅考普通名词和单层后置修饰语，没有数量或集合名词例外。",
+      "meaning": "明确区分主要物品和其地点、所属或内容。",
+      "taskDiversity": "定位中心词、由动词找主语、选择单数普通动词、纠正复数主语一致、单复数改写。",
+      "levelEvidence": "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-%20cefr-3.3-common-reference-levels-global-scale A2 的熟悉环境和直接信息交换；语法任务难度按本课判定。",
+      "externalSources": "https://dictionary.cambridge.org/us/grammar/british-grammar/noun-phrases-noun-phrases-and-verbs 与 https://writing.wisc.edu/handbook/grammarandstyle/subjectverb/ 支撑主语一致及插入修饰语情形。",
+      "courseAlignment": "A2 语法，关联 A1 房间物品及一般现在时；原 ID 保留。开放练习自评未计分，无题目音频。"
+    },
+    "questions": {
+      "head": {
+        "grammar": "basket 是单数中心名词，of towels 修饰 basket。",
+        "meaning": "在架上的主要物品是一只篮子。",
+        "answer": "basket。",
+        "explanation": "主语中心名词决定 is。",
+        "distractors": "towels 是修饰短语内的复数，shelf 位于谓语后的地点短语。",
+        "duplicates": "旧库未找到中心词定位题；比简单 be 填空多一步找主语。",
+        "level": "A2 熟悉物件及一个短介词修饰语。"
+      },
+      "be": {
+        "grammar": "名词复数 cups 与 are 一致，on the tray 可修饰主语。",
+        "meaning": "要补出复数中心词。",
+        "answer": "The cups。",
+        "explanation": "are 对应 cups，单数 cup 或 box 不适用。",
+        "distractors": "The box of cups 紧邻动词前含 cups，却以 box 为中心；The cup 单数。",
+        "duplicates": "对照 change 的主语已知后填谓语，本题反向从谓语找主语。",
+        "level": "A2 可识别普通物品词及基础 be 形式。"
+      },
+      "verb": {
+        "grammar": "单数 shop 用 opens；near the flats 不改变中心词。",
+        "meaning": "公告说商店每日八点开门。",
+        "answer": "The shop near the flats opens at eight.",
+        "explanation": "日常规律用现在式单数动词。",
+        "distractors": "open 未作三单变化；opening 没有有限动词。",
+        "duplicates": "旧课 a1-present-simple-routine 练习简单习惯，此题需忽略单数主语后的复数修饰语。",
+        "level": "A2 以简单营业通知为背景。"
+      },
+      "repair": {
+        "grammar": "复数中心词 windows 用 need，of the library 不再决定单复数。",
+        "meaning": "图书馆的窗户需要清洁。",
+        "answer": "The windows of the library need cleaning.",
+        "explanation": "改 needs 为 need，不改所属。",
+        "distractors": "原题 needs 不一致；needing 缺完整谓语。",
+        "duplicates": "同组 verb 选单数动词，此题纠正被邻近单数名词诱发的复数主语错误。",
+        "level": "A2 简短的物件维护说明。"
+      },
+      "change": {
+        "grammar": "these bags 是复数，be 用 are；of apples 仍为修饰。",
+        "meaning": "从一个苹果袋变为多个袋。",
+        "answer": "are。",
+        "explanation": "由 bag/is 转为 bags/are。",
+        "distractors": "指定一个现在式 be，单数 is 不合，其他形式不能组成题设陈述。",
+        "duplicates": "本题转换数并生成答案，区别从给定形式反找主语。",
+        "level": "A2 从单数到复数的受控改写。"
+      }
+    }
+  },
+  "a2plus-mustnt-or-dont-have-to": {
+    "fingerprint": "867e2b1698ea7a59ab4d54a30f3beb1f7b9f04f9e901d159e054d50ba9ae53ee",
+    "reviewer": "Codex（编写者第二轮逐题审校，未聘请第三方）",
+    "date": "2026-12-05",
+    "point": {
+      "cefr": "B1，British Council 将该对比列在 B1–B2，课内使用简短熟悉的告示和书面指示。",
+      "grammar": "mustn’t 加原形；don’t have to 加原形。核对各自的语义作用范围。",
+      "meaning": "禁止与无义务区分；无义务句本身不推定其他规则。",
+      "taskDiversity": "告示转写、推断选项、补语生成、纠正误读、综合条件。",
+      "levelEvidence": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation 的 B1–B2 教材对照；课内简化为基础 B1。",
+      "externalSources": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-permission-obligation 和 https://dictionary.cambridge.org/grammar/british-grammar/must 核对禁止和无义务。",
+      "courseAlignment": "B1 语法，关联条件和现场指示；保留旧 ID。口说写作单独自评，无题目音频。"
+    },
+    "questions": {
+      "sign": {
+        "grammar": "mustn’t 后用 park 原形。",
+        "meaning": "门前禁止停车。",
+        "answer": "You mustn’t park in front of this gate.",
+        "explanation": "No parking 是禁止。",
+        "distractors": "don’t have to 只取消义务，must 强制做该动作。",
+        "duplicates": "C1 相近语法题为打印许可，不是告示禁止转换。",
+        "level": "B1 熟悉公共规则的同义改写。"
+      },
+      "option": {
+        "grammar": "don’t have to bring 表无义务，后句用 can 明示两种选择。",
+        "meaning": "可以自带，也可购买。",
+        "answer": "你可以自己带午餐。",
+        "explanation": "没有自带义务，但后句明确许可。",
+        "distractors": "禁止自带与必须采购均与后句矛盾。",
+        "duplicates": "未见同一午餐场景及许可推断；与同组禁止告示不同。",
+        "level": "B1 熟悉日常活动中理解明确的选项。"
+      },
+      "structure": {
+        "grammar": "have to 后接动词原形。",
+        "meaning": "教材已给，无需额外购买。",
+        "answer": "to。",
+        "explanation": "don’t have to buy 说明无购买义务。",
+        "distractors": "一词作答，只能用 to 完成结构。",
+        "duplicates": "C1 对照题要求选完整情态结构；本题补出 to。",
+        "level": "B1 在熟悉课堂情境进行基础受控填空。"
+      },
+      "correction": {
+        "grammar": "mustn’t take 与 don’t have to take 都语法成立，语义不同。",
+        "meaning": "湿雨伞禁止带进展厅。",
+        "answer": "You mustn’t take wet umbrellas into the gallery.",
+        "explanation": "禁止保留不允许的要求，不能把它降为随意。",
+        "distractors": "另外两项分别取消义务与强制该行为。",
+        "duplicates": "原打印场景与 C1 c1-scope-negation 过近，已改为纠正反向误读。",
+        "level": "B1 日常场馆规则的澄清。"
+      },
+      "both": {
+        "grammar": "题面同时设定带水可选和饮水地点限制。",
+        "meaning": "休息区有售水且允许饮水；走廊不允许。",
+        "answer": "不带水，到休息区买水并在那里喝。",
+        "explanation": "选择同时符合自带非必需及饮水地点限制。",
+        "distractors": "两错误项虽来源不同，仍都在走廊饮水。",
+        "duplicates": "同组单条规则释义不同，这题综合物品选择与明确地点条件。",
+        "level": "B1 整合两条短指示选择实际行动。"
+      }
+    }
+  }
+}
