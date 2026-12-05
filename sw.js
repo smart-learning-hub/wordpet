@@ -1,11 +1,12 @@
 'use strict';
 
-const CACHE = 'wordpet-v3.2.1';
+const CACHE = 'wordpet-v3.3.0-rc.21';
 const ASSETS = [
-  './index.html', './app.js?v=3.2.1',
+  './learning.js?v=3.3.0-rc.21', './learning-ui.js?v=3.3.0-rc.21', './course/approved-001.js?v=3.3.0-rc.21',
+  './index.html', './app.js?v=3.3.0-rc.21',
   './bank.js?v=3.1.0', './engine.js?v=3.1.0', './grammar31.js?v=3.1.0',
-  './course/curriculum.js?v=3.2.1', './course/player.js?v=3.2.1',
-  './course/specialisms.js?v=3.2.1', './course/recorder.js?v=3.2.1',
+  './course/curriculum.js?v=3.3.0-rc.21', './course/player.js?v=3.3.0-rc.21',
+  './course/specialisms.js?v=3.3.0-rc.21', './course/recorder.js?v=3.3.0-rc.21',
   './course/a1-room-inventory.mp3',
   './course/a2-book-a-room.mp3',
   './course/b1-take-responsibility.mp3',
@@ -127,6 +128,29 @@ const ASSETS = [
   './course/b1-finished-past-time.mp3',
   './course/c2-quantifiers-and-domain.mp3',
   './course/c2-word-parts-proof-resistant.mp3',
+  './course/batch-001.js?v=3.3.0-rc.21',
+  './course/a1-wear-or-carry.mp3',
+  './course/a2-miss-common-meanings.mp3',
+  './course/a2plus-bring-or-take.mp3',
+  './course/b1-experience-and-finished-time.mp3',
+  './course/b1-passive-agent-focus.mp3',
+  './course/b1plus-perfect-result-and-activity.mp3',
+  './course/b1plus-past-perfect-reference-point.mp3',
+  './course/b2-future-perfect-milestones.mp3',
+  './course/b1-make-reach-decision.mp3',
+  './course/b2-read-claim-versus-measure.mp3',
+  './course/b1-during-or-while.mp3',
+  './course/b1-responsible-for.mp3',
+  './course/b1-have-difficulty-doing.mp3',
+  './course/b1plus-run-out-of-supplies.mp3',
+  './course/a2-look-after-someone.mp3',
+  './course/b1-interrupt-and-return-floor.mp3',
+  './course/a2-listen-library-instructions.mp3',
+  './course/b2-listen-evidence-and-proposal.mp3',
+  './course/a2plus-listen-kit-pickup-and-return.mp3',
+  './course/b2-listen-trial-comparison.mp3',
+  './course/a1-listen-ship-and-sheep.mp3',
+  './course/a2-sounds-of-plural-s.mp3',
   './course/repeat.mp3', './course/schedule.mp3', './course/reason.mp3',
   './course/revision.mp3', './manifest.webmanifest', './icon-192.png', './icon-512.png'
 ];
