@@ -200,8 +200,8 @@ function learningSummary(points) {
   const unique=[...new Map(points.map(p=>[p.id,p])).values()];
   const total=unique.length;
   const states=unique.map(learningStatus);
-  const mastered=states.filter(x=>x==='已掌握'||x==='長期掌握').length;
-  const long=states.filter(x=>x==='長期掌握').length;
+  const mastered=unique.filter(p=>E.mastered(rec(p))).length;
+  const long=unique.filter(p=>E.long(rec(p))).length;
   const dates=unique.map(p=>rec(p)?.due).filter(Number.isFinite);
   const fading=unique.filter(p=>memorySnapshot(rec(p))?.state==='需要複習').length;
   const read=unique.filter(p=>learningData().read[p.id]).length;
@@ -211,7 +211,7 @@ function learningSummary(points) {
   }).length;
   const scores=unique.map(p=>learningPoint(p)?.score).filter(Number.isFinite);
   return `<div class="learning-progress"><progress max="${total||1}" value="${mastered}" aria-label="知識點掌握度"></progress>
-    <small>掌握 ${mastered}/${total}（${total?Math.round(100*mastered/total):0}%） · 長期掌握 ${long}/${total}（${total?Math.round(100*long/total):0}%） · 已讀 ${read}/${total} · 完成練習 ${practiced}/${total} · 薄弱 ${states.filter(x=>x==='薄弱').length} · 未學 ${states.filter(x=>x==='未學習').length}</small>
+    <small>亮星 ${mastered}/${total}（${total?Math.round(100*mastered/total):0}%） · 長期掌握 ${long}/${total}（${total?Math.round(100*long/total):0}%） · 已讀 ${read}/${total} · 完成練習 ${practiced}/${total} · 薄弱 ${states.filter(x=>x==='薄弱').length} · 未學 ${states.filter(x=>x==='未學習').length}</small>
     <small>${total===1?states[0]+' · ':''}需要記憶複習 ${fading} · 專項測試 ${scores.length?Math.round(100*scores.reduce((a,b)=>a+b,0)/scores.length)+'%':'—'} · 下次複習 ${dates.length?esc(new Date(Math.min(...dates)).toLocaleString()):'—'}</small></div>`;
 }
 
