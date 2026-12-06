@@ -1,15 +1,15 @@
 'use strict';
 
-const CACHE = 'wordpet-v3.4.0-alpha.34.5';
+const CACHE = 'wordpet-v3.4.0-alpha.34.6';
 const ASSETS = [
-  './chinese-map.js?v=3.4.0-alpha.34', './progression.js?v=3.4.0-alpha.34.5',
+  './chinese-map.js?v=3.4.0-alpha.34', './progression.js?v=3.4.0-alpha.34.6',
   './course/sfcs.js?v=3.4.0-alpha.34',
   './course/p4-exam.js?v=3.4.0-alpha.34',
   './course/p4-audio.js?v=3.4.0-alpha.34',
   './course/voice.js?v=3.4.0-alpha.34',
-  './learning.js?v=3.4.0-alpha.34', './learning-ui.js?v=3.4.0-alpha.34.5', './course/approved-001.js?v=3.4.0-alpha.34',
-  './index.html', './app.js?v=3.4.0-alpha.34.5',
-  './bank.js?v=3.4.0-alpha.34', './engine.js?v=3.4.0-alpha.34.5', './grammar31.js?v=3.1.0',
+  './learning.js?v=3.4.0-alpha.34', './learning-ui.js?v=3.4.0-alpha.34.6', './course/approved-001.js?v=3.4.0-alpha.34',
+  './index.html', './app.js?v=3.4.0-alpha.34.6',
+  './bank.js?v=3.4.0-alpha.34', './engine.js?v=3.4.0-alpha.34.6', './grammar31.js?v=3.1.0',
   './course/curriculum.js?v=3.4.0-alpha.34', './course/player.js?v=3.4.0-alpha.34',
   './course/specialisms.js?v=3.4.0-alpha.34', './course/recorder.js?v=3.4.0-alpha.34',
   './course/a1-room-inventory.mp3',
