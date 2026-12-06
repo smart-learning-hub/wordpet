@@ -137,3 +137,515 @@ globalThis.WPCurriculum = {
     }
   ]
 };
+
+// RC26 original shared CEFR/P4 reading and productive-skills units. Candidate content, not school exam papers.
+WPCurriculum.lessons.push(...[
+  {
+    "id": "p4-reading-library-notice",
+    "level": "A2",
+    "module": "reading",
+    "cat": 1,
+    "title": "圖書館通知",
+    "objective": "Read the notice and locate dates, conditions and purpose.",
+    "notes": "先找標題、時間和限制；注意 before、only、instead 等詞。",
+    "example": "Library Reading Club\nThe club will meet on Thursday, 14 January, from 3:30 to 4:15 p.m. in Room 5. Bring one book you have enjoyed. The school library will close early that day, so do not return books after 3 p.m. If you cannot attend, tell Miss Lee before Wednesday. New members are welcome, but they must sign up at the library desk first.",
+    "p4Literacy": true,
+    "genre": "Notice",
+    "speaking": {
+      "prompt": "Read the notice aloud. Then answer: What book would you bring, and why? What would you do if you could not attend?",
+      "checks": [
+        "清楚讀出文字及句尾",
+        "按標點停頓，語速自然",
+        "以完整句子回答問題，提供理由"
+      ]
+    },
+    "writing": {
+      "prompt": "Write a short notice for a school art club. Include a date, time, place and one rule.",
+      "checks": [
+        "符合題目、體裁及內容要求",
+        "文章有清楚結構及銜接",
+        "檢查時態、主謂一致、拼寫及標點"
+      ],
+      "model": "Art Club\nJoin us on Friday from 3:15 to 4 p.m. in Room 8. Bring your own pencils. New members must sign up at the office before Thursday. We look forward to seeing you!"
+    },
+    "questions": [
+      {
+        "id": "time",
+        "skill": "reading",
+        "task": "time",
+        "prompt": "When does the club meeting end?",
+        "sentence": "Library Reading Club\nThe club will meet on Thursday, 14 January, from 3:30 to 4:15 p.m. in Room 5. Bring one book you have enjoyed. The school library will close early that day, so do not return books after 3 p.m. If you cannot attend, tell Miss Lee before Wednesday. New members are welcome, but they must sign up at the library desk first.",
+        "answer": "4:15 p.m.",
+        "options": [
+          "3 p.m.",
+          "3:30 p.m.",
+          "4:15 p.m."
+        ],
+        "explanation": "The notice gives the end time as 4:15 p.m."
+      },
+      {
+        "id": "place",
+        "skill": "reading",
+        "task": "place",
+        "prompt": "Where will the members meet?",
+        "sentence": "Library Reading Club\nThe club will meet on Thursday, 14 January, from 3:30 to 4:15 p.m. in Room 5. Bring one book you have enjoyed. The school library will close early that day, so do not return books after 3 p.m. If you cannot attend, tell Miss Lee before Wednesday. New members are welcome, but they must sign up at the library desk first.",
+        "answer": "Room 5",
+        "options": [
+          "Room 5",
+          "The library desk",
+          "The playground"
+        ],
+        "explanation": "The first sentence names Room 5."
+      },
+      {
+        "id": "condition",
+        "skill": "reading",
+        "task": "condition",
+        "prompt": "What must new members do first?",
+        "sentence": "Library Reading Club\nThe club will meet on Thursday, 14 January, from 3:30 to 4:15 p.m. in Room 5. Bring one book you have enjoyed. The school library will close early that day, so do not return books after 3 p.m. If you cannot attend, tell Miss Lee before Wednesday. New members are welcome, but they must sign up at the library desk first.",
+        "answer": "Sign up at the library desk",
+        "options": [
+          "Return a book",
+          "Sign up at the library desk",
+          "Tell Miss Lee after Thursday"
+        ],
+        "explanation": "New members must sign up first."
+      },
+      {
+        "id": "reason",
+        "skill": "reading",
+        "task": "reason",
+        "prompt": "Why should pupils return books before 3 p.m.?",
+        "sentence": "Library Reading Club\nThe club will meet on Thursday, 14 January, from 3:30 to 4:15 p.m. in Room 5. Bring one book you have enjoyed. The school library will close early that day, so do not return books after 3 p.m. If you cannot attend, tell Miss Lee before Wednesday. New members are welcome, but they must sign up at the library desk first.",
+        "answer": "The library will close early",
+        "options": [
+          "The club is cancelled",
+          "The library will close early",
+          "Books cannot be borrowed again"
+        ],
+        "explanation": "The notice explicitly explains the early closing."
+      },
+      {
+        "id": "purpose",
+        "skill": "reading",
+        "task": "purpose",
+        "prompt": "What is the main purpose of this notice?",
+        "sentence": "Library Reading Club\nThe club will meet on Thursday, 14 January, from 3:30 to 4:15 p.m. in Room 5. Bring one book you have enjoyed. The school library will close early that day, so do not return books after 3 p.m. If you cannot attend, tell Miss Lee before Wednesday. New members are welcome, but they must sign up at the library desk first.",
+        "answer": "To give arrangements for a club meeting",
+        "options": [
+          "To review a novel",
+          "To give arrangements for a club meeting",
+          "To explain how to write a book"
+        ],
+        "explanation": "It gives the meeting arrangements and rules."
+      }
+    ]
+  },
+  {
+    "id": "p4-reading-lost-lunchbox",
+    "level": "A2",
+    "module": "reading",
+    "cat": 1,
+    "title": "遺失的午餐盒",
+    "objective": "Identify sequence, evidence and feelings.",
+    "notes": "先按事件順序整理線索，再以人物行為推斷感受，不只猜測。",
+    "example": "On Monday, Ella could not find her lunchbox after the morning break. She checked her classroom twice and asked her friend Ben for help. Ben remembered seeing a blue box beside the playground bench. They went there, but the box was gone. Just then, a caretaker called to them. He had put the lunchbox in the school office because rain was coming. Ella thanked him and promised to put her name on the box. At lunchtime, she shared an apple with Ben.",
+    "p4Literacy": true,
+    "genre": "Story",
+    "speaking": {
+      "prompt": "Read the story aloud. Then retell the events in order. Answer: How would you feel if you lost your lunchbox?",
+      "checks": [
+        "清楚讀出文字及句尾",
+        "按標點停頓，語速自然",
+        "以完整句子回答問題，提供理由"
+      ]
+    },
+    "writing": {
+      "prompt": "Write four paragraphs about a time you lost something and someone helped you. Aim for 120–140 words; include feelings and a lesson.",
+      "checks": [
+        "符合題目、體裁及內容要求",
+        "文章有清楚結構及銜接",
+        "檢查時態、主謂一致、拼寫及標點"
+      ],
+      "model": "Last Friday, I lost my pencil case during the lunch break. I felt worried because it contained my favourite pen.\nFirst, I searched my classroom and looked under my desk. I could not find it anywhere, so I asked my friend for help.\nShe remembered that I had taken it to the library. We hurried there together. The librarian showed us a pencil case that someone had handed in. I was delighted when I recognised mine. I thanked the librarian and my friend.\nAfter school, I put a name label on my pencil case. I also made a habit of checking my belongings before leaving a room. That experience taught me to be more careful and to appreciate the people who help me."
+    },
+    "questions": [
+      {
+        "id": "order",
+        "skill": "reading",
+        "task": "order",
+        "prompt": "What did Ella do before asking Ben for help?",
+        "sentence": "On Monday, Ella could not find her lunchbox after the morning break. She checked her classroom twice and asked her friend Ben for help. Ben remembered seeing a blue box beside the playground bench. They went there, but the box was gone. Just then, a caretaker called to them. He had put the lunchbox in the school office because rain was coming. Ella thanked him and promised to put her name on the box. At lunchtime, she shared an apple with Ben.",
+        "answer": "She checked her classroom.",
+        "options": [
+          "She visited the office.",
+          "She checked her classroom.",
+          "She shared an apple."
+        ],
+        "explanation": "The second sentence gives the order."
+      },
+      {
+        "id": "reference",
+        "skill": "reading",
+        "task": "reference",
+        "prompt": "Who does “He” refer to in the sentence about the school office?",
+        "sentence": "On Monday, Ella could not find her lunchbox after the morning break. She checked her classroom twice and asked her friend Ben for help. Ben remembered seeing a blue box beside the playground bench. They went there, but the box was gone. Just then, a caretaker called to them. He had put the lunchbox in the school office because rain was coming. Ella thanked him and promised to put her name on the box. At lunchtime, she shared an apple with Ben.",
+        "answer": "The caretaker",
+        "options": [
+          "Ben",
+          "The caretaker",
+          "Ella’s teacher"
+        ],
+        "explanation": "The preceding sentence introduces the caretaker."
+      },
+      {
+        "id": "cause",
+        "skill": "reading",
+        "task": "cause",
+        "prompt": "Why did the caretaker move the lunchbox?",
+        "sentence": "On Monday, Ella could not find her lunchbox after the morning break. She checked her classroom twice and asked her friend Ben for help. Ben remembered seeing a blue box beside the playground bench. They went there, but the box was gone. Just then, a caretaker called to them. He had put the lunchbox in the school office because rain was coming. Ella thanked him and promised to put her name on the box. At lunchtime, she shared an apple with Ben.",
+        "answer": "Rain was coming.",
+        "options": [
+          "Rain was coming.",
+          "He wanted to eat lunch.",
+          "The box had no lid."
+        ],
+        "explanation": "The text states the reason directly."
+      },
+      {
+        "id": "inference",
+        "skill": "reading",
+        "task": "inference",
+        "prompt": "Which action suggests Ella was grateful to Ben?",
+        "sentence": "On Monday, Ella could not find her lunchbox after the morning break. She checked her classroom twice and asked her friend Ben for help. Ben remembered seeing a blue box beside the playground bench. They went there, but the box was gone. Just then, a caretaker called to them. He had put the lunchbox in the school office because rain was coming. Ella thanked him and promised to put her name on the box. At lunchtime, she shared an apple with Ben.",
+        "answer": "She shared an apple with him.",
+        "options": [
+          "She checked the classroom.",
+          "She shared an apple with him.",
+          "She went to the office."
+        ],
+        "explanation": "Sharing food after Ben helped her suggests gratitude."
+      },
+      {
+        "id": "lesson",
+        "skill": "reading",
+        "task": "lesson",
+        "prompt": "Which title best fits the story?",
+        "sentence": "On Monday, Ella could not find her lunchbox after the morning break. She checked her classroom twice and asked her friend Ben for help. Ben remembered seeing a blue box beside the playground bench. They went there, but the box was gone. Just then, a caretaker called to them. He had put the lunchbox in the school office because rain was coming. Ella thanked him and promised to put her name on the box. At lunchtime, she shared an apple with Ben.",
+        "answer": "A Lost Lunchbox and Helpful Friends",
+        "options": [
+          "A Rainy Sports Day",
+          "A Lost Lunchbox and Helpful Friends",
+          "A New School Rule"
+        ],
+        "explanation": "The story follows the search and the help Ella received."
+      }
+    ]
+  },
+  {
+    "id": "p4-reading-healthy-habits",
+    "level": "A2",
+    "module": "reading",
+    "cat": 1,
+    "title": "健康生活小指南",
+    "objective": "Recognise advice, main ideas and supporting details.",
+    "notes": "分辨建議與原因；用段落主題句找主旨。",
+    "example": "Small habits can help you feel ready for school. First, eat breakfast before you leave home. A balanced breakfast gives you energy for the morning. Next, carry a bottle of water and drink regularly, especially after exercise. You do not need a sweet drink every time you feel thirsty. Finally, prepare your schoolbag before bedtime. This simple habit saves time in the morning and helps you feel calmer. Try one new habit this week rather than changing everything at once.",
+    "p4Literacy": true,
+    "genre": "Information text",
+    "speaking": {
+      "prompt": "Read the advice aloud. Then explain two healthy habits you already have and one you would like to develop.",
+      "checks": [
+        "清楚讀出文字及句尾",
+        "按標點停頓，語速自然",
+        "以完整句子回答問題，提供理由"
+      ]
+    },
+    "writing": {
+      "prompt": "Write one paragraph giving a friend three healthy school-day tips. Use first, next and finally, and explain each tip.",
+      "checks": [
+        "符合題目、體裁及內容要求",
+        "文章有清楚結構及銜接",
+        "檢查時態、主謂一致、拼寫及標點"
+      ],
+      "model": "First, eat a healthy breakfast so that you have energy for lessons. Next, take a bottle of water and drink from it throughout the day. Finally, pack your schoolbag before bedtime because this will save time in the morning."
+    },
+    "questions": [
+      {
+        "id": "main",
+        "skill": "reading",
+        "task": "main",
+        "prompt": "What is the main idea of this information text?",
+        "sentence": "Small habits can help you feel ready for school. First, eat breakfast before you leave home. A balanced breakfast gives you energy for the morning. Next, carry a bottle of water and drink regularly, especially after exercise. You do not need a sweet drink every time you feel thirsty. Finally, prepare your schoolbag before bedtime. This simple habit saves time in the morning and helps you feel calmer. Try one new habit this week rather than changing everything at once.",
+        "answer": "Small habits can make school days easier.",
+        "options": [
+          "School should start later.",
+          "Small habits can make school days easier.",
+          "Exercise is the only healthy habit."
+        ],
+        "explanation": "The opening sentence introduces the three habits."
+      },
+      {
+        "id": "detail",
+        "skill": "reading",
+        "task": "detail",
+        "prompt": "What does the writer suggest carrying?",
+        "sentence": "Small habits can help you feel ready for school. First, eat breakfast before you leave home. A balanced breakfast gives you energy for the morning. Next, carry a bottle of water and drink regularly, especially after exercise. You do not need a sweet drink every time you feel thirsty. Finally, prepare your schoolbag before bedtime. This simple habit saves time in the morning and helps you feel calmer. Try one new habit this week rather than changing everything at once.",
+        "answer": "A bottle of water",
+        "options": [
+          "A bottle of water",
+          "A bag of sweets",
+          "An extra breakfast"
+        ],
+        "explanation": "The second piece of advice names a bottle of water."
+      },
+      {
+        "id": "meaning",
+        "skill": "reading",
+        "task": "meaning",
+        "prompt": "What does “regularly” mean here?",
+        "sentence": "Small habits can help you feel ready for school. First, eat breakfast before you leave home. A balanced breakfast gives you energy for the morning. Next, carry a bottle of water and drink regularly, especially after exercise. You do not need a sweet drink every time you feel thirsty. Finally, prepare your schoolbag before bedtime. This simple habit saves time in the morning and helps you feel calmer. Try one new habit this week rather than changing everything at once.",
+        "answer": "At repeated times",
+        "options": [
+          "Only once",
+          "At repeated times",
+          "Very quickly"
+        ],
+        "explanation": "Regularly means repeatedly or at reasonably frequent intervals."
+      },
+      {
+        "id": "benefit",
+        "skill": "reading",
+        "task": "benefit",
+        "prompt": "How can preparing a schoolbag at night help?",
+        "sentence": "Small habits can help you feel ready for school. First, eat breakfast before you leave home. A balanced breakfast gives you energy for the morning. Next, carry a bottle of water and drink regularly, especially after exercise. You do not need a sweet drink every time you feel thirsty. Finally, prepare your schoolbag before bedtime. This simple habit saves time in the morning and helps you feel calmer. Try one new habit this week rather than changing everything at once.",
+        "answer": "It saves time in the morning.",
+        "options": [
+          "It saves time in the morning.",
+          "It makes the bag lighter.",
+          "It replaces breakfast."
+        ],
+        "explanation": "The text explicitly gives this benefit."
+      },
+      {
+        "id": "application",
+        "skill": "reading",
+        "task": "application",
+        "prompt": "Which action follows the final advice?",
+        "sentence": "Small habits can help you feel ready for school. First, eat breakfast before you leave home. A balanced breakfast gives you energy for the morning. Next, carry a bottle of water and drink regularly, especially after exercise. You do not need a sweet drink every time you feel thirsty. Finally, prepare your schoolbag before bedtime. This simple habit saves time in the morning and helps you feel calmer. Try one new habit this week rather than changing everything at once.",
+        "answer": "Start with one new habit this week.",
+        "options": [
+          "Change every habit today.",
+          "Start with one new habit this week.",
+          "Wait until next year."
+        ],
+        "explanation": "The final sentence recommends trying one habit at a time."
+      }
+    ]
+  },
+  {
+    "id": "p4-reading-pen-friend",
+    "level": "A2",
+    "module": "reading",
+    "cat": 1,
+    "title": "筆友來信",
+    "objective": "Identify writer, audience, purpose and details.",
+    "notes": "信件開頭和結尾可判斷對象；圈出邀請、問題和時間。",
+    "example": "Dear Sam,\nThank you for telling me about your school. Our class is planning a small book fair next month. Each pupil can bring two books to exchange with classmates. We are not selling them because we want everyone to join in without spending money. I am going to bring a mystery story and a book about animals. Would you like to tell me about a book you enjoyed recently? I would love to hear why you liked it.\nBest wishes,\nRuby",
+    "p4Literacy": true,
+    "genre": "Letter",
+    "speaking": {
+      "prompt": "Read Ruby’s letter aloud. Then answer in full sentences: What book would you recommend? Why?",
+      "checks": [
+        "清楚讀出文字及句尾",
+        "按標點停頓，語速自然",
+        "以完整句子回答問題，提供理由"
+      ]
+    },
+    "writing": {
+      "prompt": "Write a reply to Ruby. Answer her question, give a reason and ask one question about the book fair.",
+      "checks": [
+        "符合題目、體裁及內容要求",
+        "文章有清楚結構及銜接",
+        "檢查時態、主謂一致、拼寫及標點"
+      ],
+      "model": "Dear Ruby,\nYour book fair sounds exciting! I recently enjoyed a story about a girl who rescued a small dog. I liked it because the girl was brave and kind. The ending made me smile.\nWill you be able to exchange both of your books at the fair? I hope you find something interesting to read.\nBest wishes,\nSam"
+    },
+    "questions": [
+      {
+        "id": "writer",
+        "skill": "reading",
+        "task": "writer",
+        "prompt": "Who wrote this letter?",
+        "sentence": "Dear Sam,\nThank you for telling me about your school. Our class is planning a small book fair next month. Each pupil can bring two books to exchange with classmates. We are not selling them because we want everyone to join in without spending money. I am going to bring a mystery story and a book about animals. Would you like to tell me about a book you enjoyed recently? I would love to hear why you liked it.\nBest wishes,\nRuby",
+        "answer": "Ruby",
+        "options": [
+          "Sam",
+          "Ruby",
+          "A teacher"
+        ],
+        "explanation": "The closing identifies Ruby as the writer."
+      },
+      {
+        "id": "event",
+        "skill": "reading",
+        "task": "event",
+        "prompt": "What is Ruby’s class planning?",
+        "sentence": "Dear Sam,\nThank you for telling me about your school. Our class is planning a small book fair next month. Each pupil can bring two books to exchange with classmates. We are not selling them because we want everyone to join in without spending money. I am going to bring a mystery story and a book about animals. Would you like to tell me about a book you enjoyed recently? I would love to hear why you liked it.\nBest wishes,\nRuby",
+        "answer": "A book fair",
+        "options": [
+          "A sports competition",
+          "A book fair",
+          "A music lesson"
+        ],
+        "explanation": "The second sentence names the book fair."
+      },
+      {
+        "id": "reason",
+        "skill": "reading",
+        "task": "reason",
+        "prompt": "Why will pupils exchange rather than sell books?",
+        "sentence": "Dear Sam,\nThank you for telling me about your school. Our class is planning a small book fair next month. Each pupil can bring two books to exchange with classmates. We are not selling them because we want everyone to join in without spending money. I am going to bring a mystery story and a book about animals. Would you like to tell me about a book you enjoyed recently? I would love to hear why you liked it.\nBest wishes,\nRuby",
+        "answer": "Everyone can join without spending money.",
+        "options": [
+          "Books are too heavy.",
+          "Everyone can join without spending money.",
+          "The school has no books."
+        ],
+        "explanation": "Ruby explains the purpose with because."
+      },
+      {
+        "id": "detail",
+        "skill": "reading",
+        "task": "detail",
+        "prompt": "What kinds of books will Ruby bring?",
+        "sentence": "Dear Sam,\nThank you for telling me about your school. Our class is planning a small book fair next month. Each pupil can bring two books to exchange with classmates. We are not selling them because we want everyone to join in without spending money. I am going to bring a mystery story and a book about animals. Would you like to tell me about a book you enjoyed recently? I would love to hear why you liked it.\nBest wishes,\nRuby",
+        "answer": "A mystery story and a book about animals",
+        "options": [
+          "Two cookbooks",
+          "A mystery story and a book about animals",
+          "A dictionary and a comic"
+        ],
+        "explanation": "Ruby explicitly lists both books."
+      },
+      {
+        "id": "reply",
+        "skill": "reading",
+        "task": "reply",
+        "prompt": "What should Sam include in a reply?",
+        "sentence": "Dear Sam,\nThank you for telling me about your school. Our class is planning a small book fair next month. Each pupil can bring two books to exchange with classmates. We are not selling them because we want everyone to join in without spending money. I am going to bring a mystery story and a book about animals. Would you like to tell me about a book you enjoyed recently? I would love to hear why you liked it.\nBest wishes,\nRuby",
+        "answer": "A book Sam enjoyed and the reason",
+        "options": [
+          "A list of school rules",
+          "A book Sam enjoyed and the reason",
+          "The price of every book"
+        ],
+        "explanation": "Ruby asks about a favourite recent book and why Sam liked it."
+      }
+    ]
+  },
+  {
+    "id": "p4-reading-park-project",
+    "level": "B1",
+    "module": "reading",
+    "cat": 1,
+    "title": "公園志願者的決定",
+    "objective": "Infer motivations and distinguish evidence from assumptions.",
+    "notes": "找轉折詞 although、however、instead；推斷時引用具體行動或說話作證據。",
+    "example": "Last Saturday, our class volunteered at a neighbourhood park. We had planned to collect litter near the pond, but a sign warned that the path was closed after heavy rain. Some pupils wanted to wait for it to reopen. Our teacher suggested that we work near the entrance instead. At first, I was disappointed because I had hoped to see the ducks. However, while sorting rubbish, I met a gardener who explained why plastic could harm wildlife. By noon, we had filled four bags. Although we never reached the pond, I felt that our morning had been worthwhile. I decided to return with my family the following month.",
+    "p4Literacy": true,
+    "genre": "Recount",
+    "speaking": {
+      "prompt": "Read the recount aloud, paying attention to pauses around conjunctions. Answer: Why did the plan change? What would you have done?",
+      "checks": [
+        "清楚讀出文字及句尾",
+        "按標點停頓，語速自然",
+        "以完整句子回答問題，提供理由"
+      ]
+    },
+    "writing": {
+      "prompt": "Write a personal recount about a plan that changed unexpectedly. Use four paragraphs, at least two linking words and a reflection. Aim for 120–140 words.",
+      "checks": [
+        "符合題目、體裁及內容要求",
+        "文章有清楚結構及銜接",
+        "檢查時態、主謂一致、拼寫及標點"
+      ],
+      "model": "Last Sunday, my family planned to visit a beach, but heavy rain changed our plans. I was disappointed because I had packed my swimming things the night before.\nInstead, we visited a small science museum. At first, I did not think it would be interesting. However, I soon discovered a room full of simple experiments.\nMy brother and I worked together to build a paper bridge. We tried several designs before our bridge could hold ten coins. A museum guide explained why some shapes were stronger than others. I enjoyed learning something new with my family.\nWhen we returned home, I realised that a change of plan was not always a bad thing. Sometimes an unexpected experience can become a happy memory."
+    },
+    "questions": [
+      {
+        "id": "change",
+        "skill": "reading",
+        "task": "change",
+        "prompt": "Why did the class change its original plan?",
+        "sentence": "Last Saturday, our class volunteered at a neighbourhood park. We had planned to collect litter near the pond, but a sign warned that the path was closed after heavy rain. Some pupils wanted to wait for it to reopen. Our teacher suggested that we work near the entrance instead. At first, I was disappointed because I had hoped to see the ducks. However, while sorting rubbish, I met a gardener who explained why plastic could harm wildlife. By noon, we had filled four bags. Although we never reached the pond, I felt that our morning had been worthwhile. I decided to return with my family the following month.",
+        "answer": "The path near the pond was closed.",
+        "options": [
+          "The teacher forgot the bags.",
+          "The path near the pond was closed.",
+          "The ducks had left."
+        ],
+        "explanation": "The sign warned of the path closure."
+      },
+      {
+        "id": "feeling",
+        "skill": "reading",
+        "task": "feeling",
+        "prompt": "Why was the narrator disappointed at first?",
+        "sentence": "Last Saturday, our class volunteered at a neighbourhood park. We had planned to collect litter near the pond, but a sign warned that the path was closed after heavy rain. Some pupils wanted to wait for it to reopen. Our teacher suggested that we work near the entrance instead. At first, I was disappointed because I had hoped to see the ducks. However, while sorting rubbish, I met a gardener who explained why plastic could harm wildlife. By noon, we had filled four bags. Although we never reached the pond, I felt that our morning had been worthwhile. I decided to return with my family the following month.",
+        "answer": "The narrator had hoped to see the ducks.",
+        "options": [
+          "The narrator disliked the teacher.",
+          "The narrator had hoped to see the ducks.",
+          "The bags were full."
+        ],
+        "explanation": "The narrator gives the reason explicitly."
+      },
+      {
+        "id": "contrast",
+        "skill": "reading",
+        "task": "contrast",
+        "prompt": "What does “However” introduce?",
+        "sentence": "Last Saturday, our class volunteered at a neighbourhood park. We had planned to collect litter near the pond, but a sign warned that the path was closed after heavy rain. Some pupils wanted to wait for it to reopen. Our teacher suggested that we work near the entrance instead. At first, I was disappointed because I had hoped to see the ducks. However, while sorting rubbish, I met a gardener who explained why plastic could harm wildlife. By noon, we had filled four bags. Although we never reached the pond, I felt that our morning had been worthwhile. I decided to return with my family the following month.",
+        "answer": "A change from disappointment to a useful experience",
+        "options": [
+          "A second reason to cancel the visit",
+          "A change from disappointment to a useful experience",
+          "A description of the rain"
+        ],
+        "explanation": "The gardener’s explanation changes the direction of the account."
+      },
+      {
+        "id": "inference",
+        "skill": "reading",
+        "task": "inference",
+        "prompt": "Which detail best supports the idea that the narrator valued the experience?",
+        "sentence": "Last Saturday, our class volunteered at a neighbourhood park. We had planned to collect litter near the pond, but a sign warned that the path was closed after heavy rain. Some pupils wanted to wait for it to reopen. Our teacher suggested that we work near the entrance instead. At first, I was disappointed because I had hoped to see the ducks. However, while sorting rubbish, I met a gardener who explained why plastic could harm wildlife. By noon, we had filled four bags. Although we never reached the pond, I felt that our morning had been worthwhile. I decided to return with my family the following month.",
+        "answer": "The narrator decided to return with family.",
+        "options": [
+          "The sign was near the pond.",
+          "Some pupils wanted to wait.",
+          "The narrator decided to return with family."
+        ],
+        "explanation": "The decision to return indicates the experience was valued."
+      },
+      {
+        "id": "theme",
+        "skill": "reading",
+        "task": "theme",
+        "prompt": "What is the most suitable message of the recount?",
+        "sentence": "Last Saturday, our class volunteered at a neighbourhood park. We had planned to collect litter near the pond, but a sign warned that the path was closed after heavy rain. Some pupils wanted to wait for it to reopen. Our teacher suggested that we work near the entrance instead. At first, I was disappointed because I had hoped to see the ducks. However, while sorting rubbish, I met a gardener who explained why plastic could harm wildlife. By noon, we had filled four bags. Although we never reached the pond, I felt that our morning had been worthwhile. I decided to return with my family the following month.",
+        "answer": "An unexpected change can still lead to a meaningful experience.",
+        "options": [
+          "Plans must never change.",
+          "An unexpected change can still lead to a meaningful experience.",
+          "Wildlife should never be observed."
+        ],
+        "explanation": "The ending shows value despite the change of plan."
+      }
+    ]
+  }
+]);
+
+// RC30: append original inference variants; existing question order and IDs are unchanged.
+(function(){const extra={"p4-reading-library-notice": [["rc30-infer-absence", "A pupil knows on Tuesday that she cannot attend. What should she do?", "Tell Miss Lee on Tuesday.", ["Tell Miss Lee on Tuesday.", "Wait until Thursday.", "Return a book after 3 p.m."], "The notice asks absent pupils to tell Miss Lee before Wednesday."], ["rc30-infer-new", "A new pupil has a book ready. Is that enough to join the meeting?", "No, the pupil must sign up first.", ["Yes, bringing a book is enough.", "No, the pupil must sign up first.", "No, the club is closed to new members."], "The final sentence adds a condition for new members."]], "p4-reading-lost-lunchbox": [["rc30-infer-label", "Why would putting her name on the box help Ella in the future?", "Someone who finds it can identify its owner.", ["It will make the box waterproof.", "Someone who finds it can identify its owner.", "It will make her lunch last longer."], "A name label helps identify the owner of a lost item."], ["rc30-infer-ben", "Which detail shows that Ben paid attention to his surroundings?", "He remembered seeing a blue box near the bench.", ["He asked the caretaker to open the office.", "He remembered seeing a blue box near the bench.", "He put a name on the box."], "Ben remembered a specific object and location."]], "p4-reading-healthy-habits": [["rc30-infer-priority", "A pupil finds all the changes difficult. What would the writer recommend?", "Start with one new habit.", ["Start with one new habit.", "Change everything immediately.", "Give up all the habits."], "The last sentence recommends trying one new habit rather than changing everything."], ["rc30-infer-preparation", "Which problem is preparing a schoolbag at night most likely to reduce?", "Rushing to find things in the morning.", ["Feeling thirsty after sport.", "Rushing to find things in the morning.", "Forgetting how to exercise."], "Preparing the bag before bedtime saves time the next morning."]], "p4-reading-pen-friend": [["rc30-infer-fair", "Why is a book exchange suitable for pupils who have little spending money?", "They can join without buying books.", ["They must pay for each book.", "They can join without buying books.", "They can sell all their books."], "Ruby explicitly explains the fair is not selling books so everyone can join."], ["rc30-infer-reply", "Which reply would best answer Ruby’s request?", "Name a book and explain why it was enjoyable.", ["Describe the weather without mentioning a book.", "Name a book and explain why it was enjoyable.", "Ask Ruby to buy a mystery book."], "Ruby asks Sam to tell her about a book and why he liked it."]], "p4-reading-park-project": [["rc30-infer-flexibility", "What does the teacher’s suggestion show about responding to unexpected problems?", "An alternative plan can still serve the original purpose.", ["The original plan must be followed regardless of safety.", "An alternative plan can still serve the original purpose.", "Volunteering is useful only near a pond."], "The pupils still collected litter after changing location."], ["rc30-infer-learning", "How did the gardener help change the narrator’s view?", "He explained the importance of protecting wildlife from plastic.", ["He reopened the path to the pond.", "He promised that the ducks would appear.", "He explained the importance of protecting wildlife from plastic."], "The explanation helped the narrator understand the value of the work."]]}; for(const p of WPCurriculum.lessons){for(const [id,prompt,answer,options,explanation] of extra[p.id]||[]){p.questions.push({id,skill:"reading",task:id,prompt,sentence:p.example,answer,options,explanation});}}})();

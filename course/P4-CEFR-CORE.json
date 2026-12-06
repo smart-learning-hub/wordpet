@@ -1,0 +1,1594 @@
+{
+  "scope": "Selected shared P4 / existing CEFR points; not official exam syllabus or level equivalence",
+  "points": [
+    {
+      "id": "g:0",
+      "category": "Tenses",
+      "level": "A2",
+      "title": "一般現在時第三人稱",
+      "added": 7
+    },
+    {
+      "id": "g:1",
+      "category": "Tenses",
+      "level": "A2",
+      "title": "現在進行時",
+      "added": 7
+    },
+    {
+      "id": "g:2",
+      "category": "Tenses",
+      "level": "A2",
+      "title": "一般過去時",
+      "added": 13
+    },
+    {
+      "id": "g:3",
+      "category": "Tenses",
+      "level": "B1",
+      "title": "現在完成時",
+      "added": 11
+    },
+    {
+      "id": "g:21:0",
+      "category": "Tenses",
+      "level": "B1",
+      "title": "過去進行時",
+      "added": 7
+    },
+    {
+      "id": "g:22:6",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "時間介詞 at on in",
+      "added": 7
+    },
+    {
+      "id": "g:22:3",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "所有格代詞",
+      "added": 7
+    },
+    {
+      "id": "g:22:0",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "some 與 any",
+      "added": 3
+    },
+    {
+      "id": "g:22:1",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "much 與 many",
+      "added": 3
+    },
+    {
+      "id": "g:22:2",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "there is 與 there are",
+      "added": 7
+    },
+    {
+      "id": "g:9",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "主謂一致",
+      "added": 7
+    },
+    {
+      "id": "g:7",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "冠詞 a/an",
+      "added": 7
+    },
+    {
+      "id": "g:5",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "比較級",
+      "added": 3
+    },
+    {
+      "id": "g:6",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "最高級",
+      "added": 3
+    },
+    {
+      "id": "g:21:11",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "反身代詞",
+      "added": 7
+    },
+    {
+      "id": "g:21:8",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "although",
+      "added": 3
+    },
+    {
+      "id": "3:0",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "interested in",
+      "added": 3
+    },
+    {
+      "id": "3:2",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "proud of",
+      "added": 3
+    },
+    {
+      "id": "3:3",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "good at",
+      "added": 3
+    },
+    {
+      "id": "3:5",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "listen to",
+      "added": 3
+    },
+    {
+      "id": "3:6",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "afraid of",
+      "added": 3
+    },
+    {
+      "id": "3:8",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "different from",
+      "added": 3
+    },
+    {
+      "id": "3:9",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "wait for",
+      "added": 3
+    },
+    {
+      "id": "3:10",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "arrive at",
+      "added": 3
+    },
+    {
+      "id": "3:11",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "arrive in",
+      "added": 3
+    },
+    {
+      "id": "3:13",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "belong to",
+      "added": 3
+    },
+    {
+      "id": "3:22:0",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "worried about",
+      "added": 3
+    },
+    {
+      "id": "3:22:1",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "good for",
+      "added": 3
+    },
+    {
+      "id": "v:borrow",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "borrow",
+      "added": 2
+    },
+    {
+      "id": "v:lend",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "lend",
+      "added": 2
+    },
+    {
+      "id": "v:prepare",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "prepare",
+      "added": 2
+    },
+    {
+      "id": "v:compare",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "compare",
+      "added": 2
+    },
+    {
+      "id": "v:explain",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "explain",
+      "added": 2
+    },
+    {
+      "id": "v:invite",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "invite",
+      "added": 2
+    },
+    {
+      "id": "v:attend",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "attend",
+      "added": 2
+    },
+    {
+      "id": "v:repair",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "repair",
+      "added": 2
+    },
+    {
+      "id": "v:healthy",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "healthy",
+      "added": 2
+    },
+    {
+      "id": "v:careful",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "careful",
+      "added": 2
+    },
+    {
+      "id": "v:decide",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "decide",
+      "added": 2
+    },
+    {
+      "id": "v:describe",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "describe",
+      "added": 2
+    },
+    {
+      "id": "v:collect",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "collect",
+      "added": 2
+    },
+    {
+      "id": "v:notice",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "notice",
+      "added": 2
+    },
+    {
+      "id": "v:prefer",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "prefer",
+      "added": 2
+    },
+    {
+      "id": "v:complete",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "complete",
+      "added": 2
+    },
+    {
+      "id": "v:adventure",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "adventure",
+      "added": 2
+    },
+    {
+      "id": "v:brave",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "brave",
+      "added": 2
+    },
+    {
+      "id": "v:protect",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "protect",
+      "added": 2
+    },
+    {
+      "id": "v:patient",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "patient",
+      "added": 2
+    },
+    {
+      "id": "v:journey",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "journey",
+      "added": 2
+    },
+    {
+      "id": "v:gentle",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "gentle",
+      "added": 2
+    },
+    {
+      "id": "v:delicious",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "delicious",
+      "added": 2
+    },
+    {
+      "id": "v:imagine",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "imagine",
+      "added": 2
+    },
+    {
+      "id": "v:habit",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "habit",
+      "added": 2
+    },
+    {
+      "id": "v:accept",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "accept",
+      "added": 2
+    },
+    {
+      "id": "v:allow",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "allow",
+      "added": 2
+    },
+    {
+      "id": "v:celebrate",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "celebrate",
+      "added": 2
+    },
+    {
+      "id": "v:continue",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "continue",
+      "added": 2
+    },
+    {
+      "id": "v:create",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "create",
+      "added": 2
+    },
+    {
+      "id": "v:divide",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "divide",
+      "added": 2
+    },
+    {
+      "id": "v:enter",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "enter",
+      "added": 2
+    },
+    {
+      "id": "v:follow",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "follow",
+      "added": 2
+    },
+    {
+      "id": "v:include",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "include",
+      "added": 2
+    },
+    {
+      "id": "v:join",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "join",
+      "added": 2
+    },
+    {
+      "id": "v:reply",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "reply",
+      "added": 2
+    },
+    {
+      "id": "v:share",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "share",
+      "added": 2
+    },
+    {
+      "id": "v:understand",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "understand",
+      "added": 2
+    },
+    {
+      "id": "v:comfortable",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "comfortable",
+      "added": 2
+    },
+    {
+      "id": "v:dangerous",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "dangerous",
+      "added": 2
+    },
+    {
+      "id": "v:necessary",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "necessary",
+      "added": 2
+    },
+    {
+      "id": "v:accident",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "accident",
+      "added": 2
+    },
+    {
+      "id": "v:crowded",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "crowded",
+      "added": 2
+    },
+    {
+      "id": "v:nervous",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "nervous",
+      "added": 2
+    },
+    {
+      "id": "v:safe",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "safe",
+      "added": 2
+    },
+    {
+      "id": "v:useful",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "useful",
+      "added": 2
+    },
+    {
+      "id": "g:8",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "不可數名詞",
+      "added": 3
+    },
+    {
+      "id": "g:10",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "情態動詞",
+      "added": 3
+    },
+    {
+      "id": "g:22:4",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "頻率副詞位置",
+      "added": 3
+    },
+    {
+      "id": "g:22:5",
+      "category": "Language Use",
+      "level": "A2",
+      "title": "祈使句否定式",
+      "added": 3
+    },
+    {
+      "id": "g:4",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "第一類條件句",
+      "added": 3
+    },
+    {
+      "id": "g:11",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "動名詞",
+      "added": 3
+    },
+    {
+      "id": "g:12",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "不定式",
+      "added": 3
+    },
+    {
+      "id": "g:21:9",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "because of",
+      "added": 3
+    },
+    {
+      "id": "g:21:14",
+      "category": "Tenses",
+      "level": "B1",
+      "title": "現在完成時 since",
+      "added": 7
+    },
+    {
+      "id": "g:21:13",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "few 和 little",
+      "added": 3
+    },
+    {
+      "id": "2:0",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "make a decision",
+      "added": 3
+    },
+    {
+      "id": "2:1",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "take a break",
+      "added": 3
+    },
+    {
+      "id": "2:2",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "do homework",
+      "added": 3
+    },
+    {
+      "id": "2:3",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "pay attention",
+      "added": 3
+    },
+    {
+      "id": "2:4",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "make progress",
+      "added": 3
+    },
+    {
+      "id": "2:5",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "catch a cold",
+      "added": 3
+    },
+    {
+      "id": "2:6",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "keep a promise",
+      "added": 3
+    },
+    {
+      "id": "2:7",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "save time",
+      "added": 3
+    },
+    {
+      "id": "2:8",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "heavy rain",
+      "added": 3
+    },
+    {
+      "id": "2:11",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "take notes",
+      "added": 3
+    },
+    {
+      "id": "2:12",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "solve a problem",
+      "added": 3
+    },
+    {
+      "id": "3:1",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "responsible for",
+      "added": 3
+    },
+    {
+      "id": "3:4",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "depend on",
+      "added": 3
+    },
+    {
+      "id": "3:7",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "similar to",
+      "added": 3
+    },
+    {
+      "id": "3:12",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "apologise for",
+      "added": 3
+    },
+    {
+      "id": "3:14",
+      "category": "Prepositions",
+      "level": "A2",
+      "title": "look forward to",
+      "added": 3
+    },
+    {
+      "id": "g:21:10",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "間接問句語序",
+      "added": 4
+    },
+    {
+      "id": "g:21:6",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "too 和 enough",
+      "added": 4
+    },
+    {
+      "id": "g:21:12",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "each 和 every",
+      "added": 4
+    },
+    {
+      "id": "g:22:12",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "目的不定式",
+      "added": 4
+    },
+    {
+      "id": "g:22:7",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "過去分詞形容詞與現在分詞形容詞",
+      "added": 4
+    },
+    {
+      "id": "g:22:8",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "both 與 either",
+      "added": 4
+    },
+    {
+      "id": "g:22:11",
+      "category": "Language Use",
+      "level": "B1",
+      "title": "動詞後接動名詞 enjoy",
+      "added": 4
+    },
+    {
+      "id": "2:22:0",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "have breakfast",
+      "added": 4
+    },
+    {
+      "id": "2:22:2",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "tell a joke",
+      "added": 4
+    },
+    {
+      "id": "2:22:3",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "take a photo",
+      "added": 4
+    },
+    {
+      "id": "2:22:5",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "do the dishes",
+      "added": 4
+    },
+    {
+      "id": "2:22:9",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "make the bed",
+      "added": 4
+    },
+    {
+      "id": "v:ordinary",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "ordinary",
+      "added": 2
+    },
+    {
+      "id": "v:appear",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "appear",
+      "added": 2
+    },
+    {
+      "id": "v:behave",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "behave",
+      "added": 2
+    },
+    {
+      "id": "v:cancel",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "cancel",
+      "added": 2
+    },
+    {
+      "id": "v:offer",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "offer",
+      "added": 2
+    },
+    {
+      "id": "v:promise",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "promise",
+      "added": 2
+    },
+    {
+      "id": "v:return",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "return",
+      "added": 2
+    },
+    {
+      "id": "v:address",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "address",
+      "added": 2
+    },
+    {
+      "id": "v:airport",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "airport",
+      "added": 2
+    },
+    {
+      "id": "v:alone",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "alone",
+      "added": 2
+    },
+    {
+      "id": "v:already",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "already",
+      "added": 2
+    },
+    {
+      "id": "v:angry",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "angry",
+      "added": 2
+    },
+    {
+      "id": "v:apartment",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "apartment",
+      "added": 2
+    },
+    {
+      "id": "v:autumn",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "autumn",
+      "added": 2
+    },
+    {
+      "id": "v:bicycle",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "bicycle",
+      "added": 2
+    },
+    {
+      "id": "v:bridge",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "bridge",
+      "added": 2
+    },
+    {
+      "id": "v:cheap",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "cheap",
+      "added": 2
+    },
+    {
+      "id": "v:corner",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "corner",
+      "added": 2
+    },
+    {
+      "id": "v:empty",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "empty",
+      "added": 2
+    },
+    {
+      "id": "v:friendly",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "friendly",
+      "added": 2
+    },
+    {
+      "id": "v:hungry",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "hungry",
+      "added": 2
+    },
+    {
+      "id": "v:message",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "message",
+      "added": 2
+    },
+    {
+      "id": "v:noisy",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "noisy",
+      "added": 2
+    },
+    {
+      "id": "v:quiet",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "quiet",
+      "added": 2
+    },
+    {
+      "id": "v:thirsty",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "thirsty",
+      "added": 2
+    },
+    {
+      "id": "v:curious",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "curious",
+      "added": 2
+    },
+    {
+      "id": "v:discover",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "discover",
+      "added": 2
+    },
+    {
+      "id": "v:improve",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "improve",
+      "added": 2
+    },
+    {
+      "id": "v:encourage",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "encourage",
+      "added": 2
+    },
+    {
+      "id": "v:avoid",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "avoid",
+      "added": 2
+    },
+    {
+      "id": "v:adult",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "adult",
+      "added": 2
+    },
+    {
+      "id": "v:amazing",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "amazing",
+      "added": 2
+    },
+    {
+      "id": "v:anywhere",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "anywhere",
+      "added": 2
+    },
+    {
+      "id": "v:century",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "century",
+      "added": 2
+    },
+    {
+      "id": "v:climate",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "climate",
+      "added": 2
+    },
+    {
+      "id": "v:deep",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "deep",
+      "added": 2
+    },
+    {
+      "id": "v:famous",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "famous",
+      "added": 2
+    },
+    {
+      "id": "v:foreign",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "foreign",
+      "added": 2
+    },
+    {
+      "id": "v:holiday",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "holiday",
+      "added": 2
+    },
+    {
+      "id": "v:island",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "island",
+      "added": 2
+    },
+    {
+      "id": "v:local",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "local",
+      "added": 2
+    },
+    {
+      "id": "v:loud",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "loud",
+      "added": 2
+    },
+    {
+      "id": "v:modern",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "modern",
+      "added": 2
+    },
+    {
+      "id": "v:simple",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "simple",
+      "added": 2
+    },
+    {
+      "id": "v:strange",
+      "category": "Vocabulary",
+      "level": "A2",
+      "title": "strange",
+      "added": 2
+    },
+    {
+      "id": "v:announce",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "announce",
+      "added": 2
+    },
+    {
+      "id": "v:arrange",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "arrange",
+      "added": 2
+    },
+    {
+      "id": "v:communicate",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "communicate",
+      "added": 2
+    },
+    {
+      "id": "v:develop",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "develop",
+      "added": 2
+    },
+    {
+      "id": "v:discuss",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "discuss",
+      "added": 2
+    },
+    {
+      "id": "v:escape",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "escape",
+      "added": 2
+    },
+    {
+      "id": "v:examine",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "examine",
+      "added": 2
+    },
+    {
+      "id": "v:expect",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "expect",
+      "added": 2
+    },
+    {
+      "id": "v:fail",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "fail",
+      "added": 2
+    },
+    {
+      "id": "v:introduce",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "introduce",
+      "added": 2
+    },
+    {
+      "id": "v:invent",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "invent",
+      "added": 2
+    },
+    {
+      "id": "v:manage",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "manage",
+      "added": 2
+    },
+    {
+      "id": "v:perform",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "perform",
+      "added": 2
+    },
+    {
+      "id": "v:prevent",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "prevent",
+      "added": 2
+    },
+    {
+      "id": "v:produce",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "produce",
+      "added": 2
+    },
+    {
+      "id": "v:recognise",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "recognise",
+      "added": 2
+    },
+    {
+      "id": "v:recommend",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "recommend",
+      "added": 2
+    },
+    {
+      "id": "v:reduce",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "reduce",
+      "added": 2
+    },
+    {
+      "id": "v:replace",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "replace",
+      "added": 2
+    },
+    {
+      "id": "v:report",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "report",
+      "added": 2
+    },
+    {
+      "id": "v:request",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "request",
+      "added": 2
+    },
+    {
+      "id": "v:select",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "select",
+      "added": 2
+    },
+    {
+      "id": "v:support",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "support",
+      "added": 2
+    },
+    {
+      "id": "v:survive",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "survive",
+      "added": 2
+    },
+    {
+      "id": "v:trust",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "trust",
+      "added": 2
+    },
+    {
+      "id": "v:warn",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "warn",
+      "added": 2
+    },
+    {
+      "id": "v:wonder",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "wonder",
+      "added": 2
+    },
+    {
+      "id": "v:enormous",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "enormous",
+      "added": 2
+    },
+    {
+      "id": "v:achieve",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "achieve",
+      "added": 2
+    },
+    {
+      "id": "v:confident",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "confident",
+      "added": 2
+    },
+    {
+      "id": "v:environment",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "environment",
+      "added": 2
+    },
+    {
+      "id": "v:responsible",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "responsible",
+      "added": 2
+    },
+    {
+      "id": "v:solution",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "solution",
+      "added": 2
+    },
+    {
+      "id": "v:challenge",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "challenge",
+      "added": 2
+    },
+    {
+      "id": "v:opportunity",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "opportunity",
+      "added": 2
+    },
+    {
+      "id": "v:independent",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "independent",
+      "added": 2
+    },
+    {
+      "id": "v:generous",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "generous",
+      "added": 2
+    },
+    {
+      "id": "v:fortunately",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "fortunately",
+      "added": 2
+    },
+    {
+      "id": "v:confuse",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "confuse",
+      "added": 2
+    },
+    {
+      "id": "v:suggest",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "suggest",
+      "added": 2
+    },
+    {
+      "id": "v:ability",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "ability",
+      "added": 2
+    },
+    {
+      "id": "v:abroad",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "abroad",
+      "added": 2
+    },
+    {
+      "id": "v:advantage",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "advantage",
+      "added": 2
+    },
+    {
+      "id": "v:afford",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "afford",
+      "added": 2
+    },
+    {
+      "id": "v:attitude",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "attitude",
+      "added": 2
+    },
+    {
+      "id": "v:balance",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "balance",
+      "added": 2
+    },
+    {
+      "id": "v:behaviour",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "behaviour",
+      "added": 2
+    },
+    {
+      "id": "v:cause",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "cause",
+      "added": 2
+    },
+    {
+      "id": "v:choice",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "choice",
+      "added": 2
+    },
+    {
+      "id": "v:community",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "community",
+      "added": 2
+    },
+    {
+      "id": "v:competition",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "competition",
+      "added": 2
+    },
+    {
+      "id": "v:concentrate",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "concentrate",
+      "added": 2
+    },
+    {
+      "id": "v:condition",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "condition",
+      "added": 2
+    },
+    {
+      "id": "v:consequence",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "consequence",
+      "added": 2
+    },
+    {
+      "id": "v:culture",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "culture",
+      "added": 2
+    },
+    {
+      "id": "v:damage",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "damage",
+      "added": 2
+    },
+    {
+      "id": "v:delay",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "delay",
+      "added": 2
+    },
+    {
+      "id": "v:detail",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "detail",
+      "added": 2
+    },
+    {
+      "id": "v:direction",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "direction",
+      "added": 2
+    },
+    {
+      "id": "v:effort",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "effort",
+      "added": 2
+    },
+    {
+      "id": "v:experience",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "experience",
+      "added": 2
+    },
+    {
+      "id": "v:expert",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "expert",
+      "added": 2
+    },
+    {
+      "id": "v:failure",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "failure",
+      "added": 2
+    },
+    {
+      "id": "v:future",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "future",
+      "added": 2
+    },
+    {
+      "id": "v:immediately",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "immediately",
+      "added": 2
+    },
+    {
+      "id": "v:method",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "method",
+      "added": 2
+    },
+    {
+      "id": "v:purpose",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "purpose",
+      "added": 2
+    },
+    {
+      "id": "v:result",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "result",
+      "added": 2
+    },
+    {
+      "id": "v:similar",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "similar",
+      "added": 2
+    },
+    {
+      "id": "v:successful",
+      "category": "Vocabulary",
+      "level": "B1",
+      "title": "successful",
+      "added": 2
+    }
+  ]
+}
