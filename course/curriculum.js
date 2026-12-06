@@ -9638,3 +9638,986 @@ WPCurriculum.lessons.push(...[
     ]
   }
 ]);
+
+WPCurriculum.lessons.push(...[
+  {
+    "id": "b1plus-a33-grammar-condition-mixed",
+    "level": "B1+",
+    "module": "grammar",
+    "cat": 1,
+    "title": "混合條件句：過去原因與現在結果",
+    "objective": "混合條件句：過去原因與現在結果",
+    "notes": "過去未發生的情況用 if + past perfect；現在的假設結果用 would + 原形。",
+    "example": "If I had taken the earlier train, I would be home now.",
+    "speaking": {
+      "prompt": "Explain an earlier decision and its present consequence.",
+      "model": "If I had saved the file, I would have it now.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Explain an earlier decision and its present consequence.",
+      "model": "If I had saved the file, I would have it now.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "If I had slept earlier, I ___ less tired now.",
+        "answer": "would feel",
+        "options": [
+          "will feel",
+          "would feel",
+          "would have felt yesterday"
+        ],
+        "explanation": "正確答案：would feel。過去未發生的情況用 if + past perfect；現在的假設結果用 would + 原形。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "If she had studied medicine, she ___ a doctor today.",
+        "answer": "might be",
+        "options": [
+          "was",
+          "might be",
+          "had been"
+        ],
+        "explanation": "正確答案：might be。過去未發生的情況用 if + past perfect；現在的假設結果用 would + 原形。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which refers to a present result of a past decision?",
+        "answer": "If he had applied, he might have a job now.",
+        "options": [
+          "If he had applied, he might have a job now.",
+          "If he applied yesterday, he was successful.",
+          "If he applies, he may get a job."
+        ],
+        "explanation": "正確答案：If he had applied, he might have a job now.。過去未發生的情況用 if + past perfect；現在的假設結果用 would + 原形。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "I lost the key yesterday. Now I cannot enter. Choose the unreal alternative.",
+        "answer": "If I had kept the key, I could enter now.",
+        "options": [
+          "If I keep the key, I entered yesterday.",
+          "If I had kept the key, I could enter now.",
+          "If I kept the key, I will enter now."
+        ],
+        "explanation": "正確答案：If I had kept the key, I could enter now.。過去未發生的情況用 if + past perfect；現在的假設結果用 would + 原形。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "In the example, what actually happened?",
+        "answer": "I did not take the earlier train.",
+        "options": [
+          "I did not take the earlier train.",
+          "I took the earlier train.",
+          "The earlier train has not left yet."
+        ],
+        "explanation": "正確答案：I did not take the earlier train.。過去未發生的情況用 if + past perfect；現在的假設結果用 would + 原形。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-grammar-past-deduction-negative",
+    "level": "B1+",
+    "module": "grammar",
+    "cat": 1,
+    "title": "過去事件：區分不可能與不確定",
+    "objective": "過去事件：區分不可能與不確定",
+    "notes": "can’t have + 過去分詞 表示根據證據推斷過去不可能；might not have 表示不確定。",
+    "example": "She can’t have driven here; her car is still at home.",
+    "speaking": {
+      "prompt": "Explain two possible reasons for an empty classroom.",
+      "model": "They might not have received the message. They can’t have used this door; it was locked.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Explain two possible reasons for an empty classroom.",
+      "model": "They might not have received the message. They can’t have used this door; it was locked.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "The ticket was unused. He ___ travelled using it.",
+        "answer": "can’t have",
+        "options": [
+          "can’t have",
+          "must have",
+          "should have"
+        ],
+        "explanation": "正確答案：can’t have。can’t have + 過去分詞 表示根據證據推斷過去不可能；might not have 表示不確定。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "I am not sure whether she heard us. She ___ heard the announcement.",
+        "answer": "might not have",
+        "options": [
+          "might not have",
+          "must have",
+          "can’t possibly have"
+        ],
+        "explanation": "正確答案：might not have。can’t have + 過去分詞 表示根據證據推斷過去不可能；might not have 表示不確定。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which expresses strong negative deduction?",
+        "answer": "He can’t have seen the notice.",
+        "options": [
+          "He needn’t have seen the notice.",
+          "He can’t have seen the notice.",
+          "He shouldn’t have seen the notice."
+        ],
+        "explanation": "正確答案：He can’t have seen the notice.。can’t have + 過去分詞 表示根據證據推斷過去不可能；might not have 表示不確定。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Choose the grammatical phrase.",
+        "answer": "might not have arrived",
+        "options": [
+          "might not have arrived",
+          "might not had arrived",
+          "might not has arrived"
+        ],
+        "explanation": "正確答案：might not have arrived。can’t have + 過去分詞 表示根據證據推斷過去不可能；might not have 表示不確定。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "What does “can’t have left” mean in this context?",
+        "answer": "The speaker considers leaving impossible.",
+        "options": [
+          "The speaker considers leaving impossible.",
+          "The speaker is certain the person left.",
+          "The speaker forbids leaving tomorrow."
+        ],
+        "explanation": "正確答案：The speaker considers leaving impossible.。can’t have + 過去分詞 表示根據證據推斷過去不可能；might not have 表示不確定。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-grammar-causative-arrangement",
+    "level": "B1+",
+    "module": "grammar",
+    "cat": 1,
+    "title": "使役結構：安排他人完成服務",
+    "objective": "使役結構：安排他人完成服務",
+    "notes": "have/get + 物件 + 過去分詞 表示安排服務，不一定親自完成。",
+    "example": "I had my bicycle repaired yesterday.",
+    "speaking": {
+      "prompt": "Describe three services you arranged last month.",
+      "model": "I had my bicycle repaired and got my glasses adjusted.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Describe three services you arranged last month.",
+      "model": "I had my bicycle repaired and got my glasses adjusted.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "We had the windows ___ yesterday.",
+        "answer": "cleaned",
+        "options": [
+          "cleaning",
+          "clean",
+          "cleaned"
+        ],
+        "explanation": "正確答案：cleaned。have/get + 物件 + 過去分詞 表示安排服務，不一定親自完成。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "She is getting her hair ___ this afternoon.",
+        "answer": "cut",
+        "options": [
+          "cut",
+          "to cut",
+          "cutting"
+        ],
+        "explanation": "正確答案：cut。have/get + 物件 + 過去分詞 表示安排服務，不一定親自完成。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "I had my laptop repaired. Who probably did the repair?",
+        "answer": "Someone providing a repair service.",
+        "options": [
+          "I definitely repaired it myself.",
+          "Someone providing a repair service.",
+          "Nobody repaired it."
+        ],
+        "explanation": "正確答案：Someone providing a repair service.。have/get + 物件 + 過去分詞 表示安排服務，不一定親自完成。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Choose the correct future arrangement.",
+        "answer": "We will have the roof checked.",
+        "options": [
+          "We will have the roof check.",
+          "We will have checked the roof by a worker.",
+          "We will have the roof checked."
+        ],
+        "explanation": "正確答案：We will have the roof checked.。have/get + 物件 + 過去分詞 表示安排服務，不一定親自完成。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which uses the causative pattern?",
+        "answer": "He got his watch fixed.",
+        "options": [
+          "He got his watch fixed.",
+          "His watch is broken.",
+          "He fixed his watch himself."
+        ],
+        "explanation": "正確答案：He got his watch fixed.。have/get + 物件 + 過去分詞 表示安排服務，不一定親自完成。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-reading-claim-evidence",
+    "level": "B1+",
+    "module": "reading",
+    "cat": 1,
+    "title": "閱讀：區分主張與支持證據",
+    "objective": "閱讀：區分主張與支持證據",
+    "notes": "主張是作者希望讀者接受的觀點；證據是可用來檢驗該觀點的具體事實。",
+    "example": "Claim: The new bus is useful. Evidence: Ridership rose by 20% after launch.",
+    "speaking": {
+      "prompt": "Find a claim and a supporting fact in a school notice.",
+      "model": "The notice says the library is popular and reports that visits doubled.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Find a claim and a supporting fact in a school notice.",
+      "model": "The notice says the library is popular and reports that visits doubled.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "The school says the club is popular. Fifty students joined this term. Which is the evidence?",
+        "answer": "Fifty students joined this term.",
+        "options": [
+          "The club is popular.",
+          "Everyone must join.",
+          "Fifty students joined this term."
+        ],
+        "explanation": "正確答案：Fifty students joined this term.。主張是作者希望讀者接受的觀點；證據是可用來檢驗該觀點的具體事實。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "The cafe claims its service is faster. Which evidence best tests this?",
+        "answer": "Average waiting time before and after the change.",
+        "options": [
+          "Average waiting time before and after the change.",
+          "The colour of the cafe sign.",
+          "The owner likes the cafe."
+        ],
+        "explanation": "正確答案：Average waiting time before and after the change.。主張是作者希望讀者接受的觀點；證據是可用來檢驗該觀點的具體事實。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "“This is the best park in town.” What kind of statement is it?",
+        "answer": "An evaluative claim.",
+        "options": [
+          "A set of instructions.",
+          "A measured fact.",
+          "An evaluative claim."
+        ],
+        "explanation": "正確答案：An evaluative claim.。主張是作者希望讀者接受的觀點；證據是可用來檢驗該觀點的具體事實。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "A survey of ten friends supports a new rule. What limitation matters?",
+        "answer": "The sample is small and may not represent everyone.",
+        "options": [
+          "The rule is new.",
+          "The survey uses words.",
+          "The sample is small and may not represent everyone."
+        ],
+        "explanation": "正確答案：The sample is small and may not represent everyone.。主張是作者希望讀者接受的觀點；證據是可用來檢驗該觀點的具體事實。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which sentence separates evidence from opinion?",
+        "answer": "Visits increased by 10%, but whether the park is better remains debatable.",
+        "options": [
+          "Everyone agrees without any evidence.",
+          "Visits increased by 10%, but whether the park is better remains debatable.",
+          "The park is obviously perfect."
+        ],
+        "explanation": "正確答案：Visits increased by 10%, but whether the park is better remains debatable.。主張是作者希望讀者接受的觀點；證據是可用來檢驗該觀點的具體事實。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-reading-chronology-cause",
+    "level": "B1+",
+    "module": "reading",
+    "cat": 1,
+    "title": "閱讀：時間順序不等於因果",
+    "objective": "閱讀：時間順序不等於因果",
+    "notes": "某事件發生在另一事件之後，並不自動證明前者造成後者。尋找直接理由或其他解釋。",
+    "example": "The shop changed its sign in May. Sales increased in June, when tourism also rose.",
+    "speaking": {
+      "prompt": "Explain why a sequence of events may not prove cause.",
+      "model": "Sales increased after the sign changed, but more tourists could explain the increase.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Explain why a sequence of events may not prove cause.",
+      "model": "Sales increased after the sign changed, but more tourists could explain the increase.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "The lights failed after it rained. What can we conclude without further evidence?",
+        "answer": "The failure followed the rain.",
+        "options": [
+          "The failure followed the rain.",
+          "The rain was caused by the failure.",
+          "The rain definitely caused the failure."
+        ],
+        "explanation": "正確答案：The failure followed the rain.。某事件發生在另一事件之後，並不自動證明前者造成後者。尋找直接理由或其他解釋。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "What other factor might explain the shop’s higher sales?",
+        "answer": "An increase in visitors.",
+        "options": [
+          "An increase in visitors.",
+          "The spelling of May.",
+          "The year has twelve months."
+        ],
+        "explanation": "正確答案：An increase in visitors.。某事件發生在另一事件之後，並不自動證明前者造成後者。尋找直接理由或其他解釋。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which phrase signals a possible cause rather than certainty?",
+        "answer": "may have contributed to",
+        "options": [
+          "was certainly the sole cause of",
+          "may have contributed to",
+          "definitely proves"
+        ],
+        "explanation": "正確答案：may have contributed to。某事件發生在另一事件之後，並不自動證明前者造成後者。尋找直接理由或其他解釋。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which evidence would help test whether the new sign caused sales to rise?",
+        "answer": "Sales at similar shops without new signs.",
+        "options": [
+          "A photo of a different city.",
+          "Sales at similar shops without new signs.",
+          "The names of the shop assistants."
+        ],
+        "explanation": "正確答案：Sales at similar shops without new signs.。某事件發生在另一事件之後，並不自動證明前者造成後者。尋找直接理由或其他解釋。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "What is the safest summary of the example?",
+        "answer": "The events are associated, but the cause is uncertain.",
+        "options": [
+          "Tourists never affect sales.",
+          "The sign was the only possible cause.",
+          "The events are associated, but the cause is uncertain."
+        ],
+        "explanation": "正確答案：The events are associated, but the cause is uncertain.。某事件發生在另一事件之後，並不自動證明前者造成後者。尋找直接理由或其他解釋。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-reading-reference-quantifiers",
+    "level": "B1+",
+    "module": "reading",
+    "cat": 1,
+    "title": "閱讀：辨認限定詞與數量範圍",
+    "objective": "閱讀：辨認限定詞與數量範圍",
+    "notes": "注意 some、most、all、only、at least；不要把部分人或可能性誤讀為全部或確定性。",
+    "example": "Most pupils liked the activity; only three asked for changes.",
+    "speaking": {
+      "prompt": "Summarise survey results without exaggerating.",
+      "model": "Most respondents liked the plan, but some disagreed.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Summarise survey results without exaggerating.",
+      "model": "Most respondents liked the plan, but some disagreed.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "“Some students cycle to school.” Which inference is supported?",
+        "answer": "At least a few students cycle.",
+        "options": [
+          "All students cycle.",
+          "At least a few students cycle.",
+          "Nobody cycles."
+        ],
+        "explanation": "正確答案：At least a few students cycle.。注意 some、most、all、only、at least；不要把部分人或可能性誤讀為全部或確定性。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "“At least 20 tickets remain.” Which is possible?",
+        "answer": "25 tickets remain.",
+        "options": [
+          "10 tickets remain.",
+          "No tickets remain.",
+          "25 tickets remain."
+        ],
+        "explanation": "正確答案：25 tickets remain.。注意 some、most、all、only、at least；不要把部分人或可能性誤讀為全部或確定性。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "“Only staff may enter.” Who may enter under the rule?",
+        "answer": "Staff members.",
+        "options": [
+          "All visitors.",
+          "Anyone after lunch.",
+          "Staff members."
+        ],
+        "explanation": "正確答案：Staff members.。注意 some、most、all、only、at least；不要把部分人或可能性誤讀為全部或確定性。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "“Most respondents agree.” Which summary is accurate?",
+        "answer": "More than half agree.",
+        "options": [
+          "Exactly one person agrees.",
+          "More than half agree.",
+          "Everyone agrees."
+        ],
+        "explanation": "正確答案：More than half agree.。注意 some、most、all、only、at least；不要把部分人或可能性誤讀為全部或確定性。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "“The train may be late.” Which paraphrase preserves the meaning?",
+        "answer": "There is a possibility of delay.",
+        "options": [
+          "The train has already arrived.",
+          "The train will certainly be late.",
+          "There is a possibility of delay."
+        ],
+        "explanation": "正確答案：There is a possibility of delay.。注意 some、most、all、only、at least；不要把部分人或可能性誤讀為全部或確定性。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-speaking-clarifying-assumption",
+    "level": "B1+",
+    "module": "speaking",
+    "cat": 1,
+    "title": "口語：確認假設與澄清細節",
+    "objective": "口語：確認假設與澄清細節",
+    "notes": "先說明自己的理解，再用開放式問題確認資訊，避免直接假定。",
+    "example": "Do you mean we should submit the form online rather than by post?",
+    "speaking": {
+      "prompt": "Role-play confirming instructions for a group project.",
+      "model": "Just to check, are we each preparing one slide? When should we send it?",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Role-play confirming instructions for a group project.",
+      "model": "Just to check, are we each preparing one slide? When should we send it?",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Choose a polite way to check an instruction.",
+        "answer": "Just to check, should I email the file first?",
+        "options": [
+          "Just to check, should I email the file first?",
+          "I will ignore the instructions.",
+          "Your instructions make no sense."
+        ],
+        "explanation": "正確答案：Just to check, should I email the file first?。先說明自己的理解，再用開放式問題確認資訊，避免直接假定。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which asks for a missing deadline?",
+        "answer": "When exactly is the report due?",
+        "options": [
+          "You are always late.",
+          "The report is blue.",
+          "When exactly is the report due?"
+        ],
+        "explanation": "正確答案：When exactly is the report due?。先說明自己的理解，再用開放式問題確認資訊，避免直接假定。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which checks an assumption?",
+        "answer": "Am I right in thinking that we need two copies?",
+        "options": [
+          "Am I right in thinking that we need two copies?",
+          "We definitely need two copies, no question.",
+          "You must agree with me."
+        ],
+        "explanation": "正確答案：Am I right in thinking that we need two copies?。先說明自己的理解，再用開放式問題確認資訊，避免直接假定。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "The reply is unclear. What is useful?",
+        "answer": "Could you give me an example?",
+        "options": [
+          "Could you give me an example?",
+          "I refuse to listen.",
+          "Let us stop communicating."
+        ],
+        "explanation": "正確答案：Could you give me an example?。先說明自己的理解，再用開放式問題確認資訊，避免直接假定。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which confirms agreement at the end?",
+        "answer": "So we will send the draft by Friday, correct?",
+        "options": [
+          "So we will send the draft by Friday, correct?",
+          "I do not care about the deadline.",
+          "Maybe nobody will write anything."
+        ],
+        "explanation": "正確答案：So we will send the draft by Friday, correct?。先說明自己的理解，再用開放式問題確認資訊，避免直接假定。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-speaking-balanced-opinion",
+    "level": "B1+",
+    "module": "speaking",
+    "cat": 1,
+    "title": "口語：表達有保留的立場",
+    "objective": "口語：表達有保留的立場",
+    "notes": "先交代立場，再承認合理反方觀點，最後給出理由或條件。",
+    "example": "I support the plan in principle, although the cost needs careful consideration.",
+    "speaking": {
+      "prompt": "Discuss whether homework should be reduced.",
+      "model": "I think shorter homework can help pupils rest. However, some practice is useful, so I would keep focused tasks.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Discuss whether homework should be reduced.",
+      "model": "I think shorter homework can help pupils rest. However, some practice is useful, so I would keep focused tasks.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "reading",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Choose a balanced opening.",
+        "answer": "I see the benefits, but I have one concern.",
+        "options": [
+          "I see the benefits, but I have one concern.",
+          "There is no point discussing it.",
+          "Anyone who disagrees is wrong."
+        ],
+        "explanation": "正確答案：I see the benefits, but I have one concern.。先交代立場，再承認合理反方觀點，最後給出理由或條件。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "reading",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which introduces a concession?",
+        "answer": "Although it is convenient,",
+        "options": [
+          "For example, yesterday",
+          "In alphabetical order,",
+          "Although it is convenient,"
+        ],
+        "explanation": "正確答案：Although it is convenient,。先交代立場，再承認合理反方觀點，最後給出理由或條件。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "reading",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which gives a specific reason?",
+        "answer": "It could save an hour of travel each week.",
+        "options": [
+          "It could save an hour of travel each week.",
+          "Everyone knows it.",
+          "It is just good."
+        ],
+        "explanation": "正確答案：It could save an hour of travel each week.。先交代立場，再承認合理反方觀點，最後給出理由或條件。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "reading",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which politely disagrees?",
+        "answer": "I understand your point, but I see it differently.",
+        "options": [
+          "I understand your point, but I see it differently.",
+          "Stop speaking.",
+          "You are completely stupid."
+        ],
+        "explanation": "正確答案：I understand your point, but I see it differently.。先交代立場，再承認合理反方觀點，最後給出理由或條件。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "reading",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which conclusion includes a condition?",
+        "answer": "I would support it if the costs are manageable.",
+        "options": [
+          "I support every possible plan.",
+          "There is no need to decide.",
+          "I would support it if the costs are manageable."
+        ],
+        "explanation": "正確答案：I would support it if the costs are manageable.。先交代立場，再承認合理反方觀點，最後給出理由或條件。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-writing-comparison-paragraph",
+    "level": "B1+",
+    "module": "writing",
+    "cat": 1,
+    "title": "寫作：比較段落與統一標準",
+    "objective": "寫作：比較段落與統一標準",
+    "notes": "比較兩個選項時使用相同標準，並用對比連接詞及明確結論。",
+    "example": "Both routes are cheap, but Route A takes less time while Route B offers more scenery.",
+    "speaking": {
+      "prompt": "Compare travelling by bus and by train using cost and time.",
+      "model": "Both options are affordable. The bus is cheaper, whereas the train is faster. For a short visit, I would choose the train.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Compare travelling by bus and by train using cost and time.",
+      "model": "Both options are affordable. The bus is cheaper, whereas the train is faster. For a short visit, I would choose the train.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "writing",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which compares the same criterion?",
+        "answer": "The bus costs $5, while the train costs $8.",
+        "options": [
+          "The bus has seats, and the train is popular.",
+          "The bus is red, and the train takes 20 minutes.",
+          "The bus costs $5, while the train costs $8."
+        ],
+        "explanation": "正確答案：The bus costs $5, while the train costs $8.。比較兩個選項時使用相同標準，並用對比連接詞及明確結論。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "writing",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which connector signals contrast?",
+        "answer": "whereas",
+        "options": [
+          "whereas",
+          "also",
+          "for instance"
+        ],
+        "explanation": "正確答案：whereas。比較兩個選項時使用相同標準，並用對比連接詞及明確結論。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "writing",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which topic sentence introduces both options?",
+        "answer": "There are two practical ways to reach the museum.",
+        "options": [
+          "I had breakfast at seven.",
+          "There are two practical ways to reach the museum.",
+          "The museum has a blue door."
+        ],
+        "explanation": "正確答案：There are two practical ways to reach the museum.。比較兩個選項時使用相同標準，並用對比連接詞及明確結論。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "writing",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which conclusion follows from a time priority?",
+        "answer": "If time matters most, the train is preferable.",
+        "options": [
+          "If time matters most, the train is preferable.",
+          "No comparison is possible.",
+          "The colour of the bus is decisive."
+        ],
+        "explanation": "正確答案：If time matters most, the train is preferable.。比較兩個選項時使用相同標準，並用對比連接詞及明確結論。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "writing",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which paragraph is coherent?",
+        "answer": "Both are affordable; however, the train is faster, so I prefer it.",
+        "options": [
+          "The train is fast. Apples are sweet. The bus is green.",
+          "The bus is cheap because I like music.",
+          "Both are affordable; however, the train is faster, so I prefer it."
+        ],
+        "explanation": "正確答案：Both are affordable; however, the train is faster, so I prefer it.。比較兩個選項時使用相同標準，並用對比連接詞及明確結論。"
+      }
+    ]
+  },
+  {
+    "id": "b1plus-a33-writing-revision-precision",
+    "level": "B1+",
+    "module": "writing",
+    "cat": 1,
+    "title": "寫作：修改模糊詞語與過度概括",
+    "objective": "寫作：修改模糊詞語與過度概括",
+    "notes": "把模糊形容詞換成具體資訊；沒有證據時使用適當限定詞。",
+    "example": "Many pupils use the library after school, according to the attendance records.",
+    "speaking": {
+      "prompt": "Revise a vague description of an enjoyable school activity.",
+      "model": "Twenty pupils attended the art workshop. Most completed a drawing and asked for another session.",
+      "checks": [
+        "表達清晰",
+        "使用本節重點"
+      ]
+    },
+    "writing": {
+      "prompt": "Revise a vague description of an enjoyable school activity.",
+      "model": "Twenty pupils attended the art workshop. Most completed a drawing and asked for another session.",
+      "checks": [
+        "資訊完整",
+        "檢查拼寫及標點"
+      ]
+    },
+    "questions": [
+      {
+        "id": "practice-1",
+        "skill": "writing",
+        "task": "獨立練習 1",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Choose the most specific sentence.",
+        "answer": "The workshop lasted 45 minutes.",
+        "options": [
+          "The workshop lasted 45 minutes.",
+          "The workshop was quite long.",
+          "The workshop was nice."
+        ],
+        "explanation": "正確答案：The workshop lasted 45 minutes.。把模糊形容詞換成具體資訊；沒有證據時使用適當限定詞。"
+      },
+      {
+        "id": "practice-2",
+        "skill": "writing",
+        "task": "獨立練習 2",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which avoids unsupported generalisation?",
+        "answer": "Several classmates enjoyed the trip.",
+        "options": [
+          "Several classmates enjoyed the trip.",
+          "Nobody ever dislikes trips.",
+          "Every person in the world enjoyed the trip."
+        ],
+        "explanation": "正確答案：Several classmates enjoyed the trip.。把模糊形容詞換成具體資訊；沒有證據時使用適當限定詞。"
+      },
+      {
+        "id": "practice-3",
+        "skill": "writing",
+        "task": "獨立練習 3",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Replace “It was good” with a precise description.",
+        "answer": "The guide explained the exhibits clearly.",
+        "options": [
+          "The guide explained the exhibits clearly.",
+          "It was a thing.",
+          "It was really very good."
+        ],
+        "explanation": "正確答案：The guide explained the exhibits clearly.。把模糊形容詞換成具體資訊；沒有證據時使用適當限定詞。"
+      },
+      {
+        "id": "practice-4",
+        "skill": "writing",
+        "task": "獨立練習 4",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which sentence clarifies the reference?",
+        "answer": "The library extended its opening hours.",
+        "options": [
+          "The library extended its opening hours.",
+          "They made it better somehow.",
+          "It did something with them."
+        ],
+        "explanation": "正確答案：The library extended its opening hours.。把模糊形容詞換成具體資訊；沒有證據時使用適當限定詞。"
+      },
+      {
+        "id": "practice-5",
+        "skill": "writing",
+        "task": "獨立練習 5",
+        "prompt": "選出最符合語境的答案。",
+        "sentence": "Which revision preserves uncertainty?",
+        "answer": "The change may reduce waiting time.",
+        "options": [
+          "The change may reduce waiting time.",
+          "The change will certainly solve every problem.",
+          "The change has never had any effect."
+        ],
+        "explanation": "正確答案：The change may reduce waiting time.。把模糊形容詞換成具體資訊；沒有證據時使用適當限定詞。"
+      }
+    ]
+  }
+]);
