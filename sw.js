@@ -1,17 +1,17 @@
 'use strict';
 
-const CACHE = 'wordpet-v3.4.0-alpha.27';
+const CACHE = 'wordpet-v3.4.0-alpha.34';
 const ASSETS = [
-  './chinese-map.js?v=3.4.0-alpha.27', './progression.js?v=3.4.0-alpha.27',
-  './course/sfcs.js?v=3.4.0-alpha.27',
-  './course/p4-exam.js?v=3.4.0-alpha.27',
-  './course/p4-audio.js?v=3.4.0-alpha.27',
-  './course/voice.js?v=3.4.0-alpha.27',
-  './learning.js?v=3.4.0-alpha.27', './learning-ui.js?v=3.4.0-alpha.27', './course/approved-001.js?v=3.4.0-alpha.27',
-  './index.html', './app.js?v=3.4.0-alpha.27',
-  './bank.js?v=3.4.0-alpha.27', './engine.js?v=3.1.0', './grammar31.js?v=3.1.0',
-  './course/curriculum.js?v=3.4.0-alpha.27', './course/player.js?v=3.4.0-alpha.27',
-  './course/specialisms.js?v=3.4.0-alpha.27', './course/recorder.js?v=3.4.0-alpha.27',
+  './chinese-map.js?v=3.4.0-alpha.34', './progression.js?v=3.4.0-alpha.34',
+  './course/sfcs.js?v=3.4.0-alpha.34',
+  './course/p4-exam.js?v=3.4.0-alpha.34',
+  './course/p4-audio.js?v=3.4.0-alpha.34',
+  './course/voice.js?v=3.4.0-alpha.34',
+  './learning.js?v=3.4.0-alpha.34', './learning-ui.js?v=3.4.0-alpha.34', './course/approved-001.js?v=3.4.0-alpha.34',
+  './index.html', './app.js?v=3.4.0-alpha.34',
+  './bank.js?v=3.4.0-alpha.34', './engine.js?v=3.1.0', './grammar31.js?v=3.1.0',
+  './course/curriculum.js?v=3.4.0-alpha.34', './course/player.js?v=3.4.0-alpha.34',
+  './course/specialisms.js?v=3.4.0-alpha.34', './course/recorder.js?v=3.4.0-alpha.34',
   './course/a1-room-inventory.mp3',
   './course/a2-book-a-room.mp3',
   './course/b1-take-responsibility.mp3',
@@ -133,7 +133,7 @@ const ASSETS = [
   './course/b1-finished-past-time.mp3',
   './course/c2-quantifiers-and-domain.mp3',
   './course/c2-word-parts-proof-resistant.mp3',
-  './course/batch-001.js?v=3.4.0-alpha.27',
+  './course/batch-001.js?v=3.4.0-alpha.34',
   './course/a1-wear-or-carry.mp3',
   './course/a2-miss-common-meanings.mp3',
   './course/a2plus-bring-or-take.mp3',
