@@ -1,0 +1,12 @@
+{
+  "baseCommit": "9334b06c26ee0fe910d14997c420ccbc363ce635",
+  "baseVersion": "3.2.1",
+  "baseline": { "legacyPoints": 530, "legacyQuestions": 1560, "coursePoints": 124, "courseQuestions": 620, "lessons": 114 },
+  "targetByLevel": { "A1": 25, "A2": 100, "A2+": 50, "B1": 150, "B1+": 75, "B2": 100 },
+  "targetByModule": {
+    "grammar": 100, "vocabulary": 120, "collocation": 60, "idiom": 20, "phrasal": 40,
+    "preposition": 40, "formation": 25, "pronunciation": 10, "listening": 20, "speaking": 10,
+    "reading": 20, "writing": 10, "discourse": 10, "register": 10, "mediation": 5
+  },
+  "newHeadwords": ["wear", "carry", "miss", "bring", "take", "decision"]
+}
