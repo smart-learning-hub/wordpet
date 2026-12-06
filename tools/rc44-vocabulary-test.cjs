@@ -1,0 +1,8 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),L=require('../learning.js');
+function load(f){const c={window:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),c);return JSON.parse(JSON.stringify(c.window.WORDPET_BANK));}
+const bank=load('bank.js'), rows=bank.filter(p=>p.questions.some(q=>q.id==='rc44-zh'));
+assert.equal(rows.length,38);assert.equal(new Set(bank.map(p=>p.id)).size,bank.length);
+for(const p of rows){assert.equal(p.questions.length,6);assert(['A1','A2','B1'].includes(p.level));const es=L.questions(p);for(const d of ['zh','en','context','usage'])assert(es.filter(e=>e.d===d).length>=2,p.id+' '+d);const spell=es.filter(e=>e.d==='spelling');assert.equal(spell.length,2);assert(spell.every(e=>L.metadata(p,e.q)&&e.q.answer===p.title));for(const q of p.questions){assert(q.answer&&q.explanation);assert(!q.options.length||(q.options.includes(q.answer)&&new Set(q.options).size===q.options.length));}const state=L.setup({logs:[]},[p]),item=L.point(state,p.id);assert(!L.unlocked(p,item));for(const e of es.filter(e=>e.d!=='spelling'))L.mark(state,p,e,'correct');assert(L.unlocked(p,item));assert.equal(L.classifySpelling(p,spell[0].q,p.title),'target');assert.equal(L.classifySpelling(p,spell[0].q,p.title+'x'),'unlisted');assert.equal(L.pattern(p.title,4).filter(x=>x.fixed).length,0);}
+if(process.argv[2]){const old=load(process.argv[2]);assert.equal(bank.length,old.length+38);assert.deepEqual(bank.slice(0,old.length),old);}
+console.log('RC44: 38 points, 228 scored questions, spelling gate and original bank integrity passed.');

@@ -1,0 +1,34 @@
+'use strict';
+// Audit the exact released pool. Do not confuse draft content with approved content.
+const fs=require('node:fs');
+const vm=require('node:vm');
+const assert=require('node:assert/strict');
+const L=require('../learning.js');
+const context={window:{}};
+vm.runInNewContext(fs.readFileSync(require.resolve('../bank.js'),'utf8'),context);
+require('../course/curriculum.js');
+require('../course/specialisms.js');
+require('../course/batch-001.js');
+vm.runInNewContext(fs.readFileSync(require.resolve('../course/approved-001.js'),'utf8'),context);
+const approved=new Set(context.window.WPApprovedBatch001);
+const legacy=context.window.WORDPET_BANK;
+const course=WPCurriculum.lessons.filter(p=>p.batch!=='001'||approved.has(p.id)).map(p=>({...p,id:'course:'+p.id}));
+const draft=WPCurriculum.lessons.filter(p=>p.batch==='001'&&!approved.has(p.id));
+const points=[...legacy,...course];
+assert.equal(new Set(points.map(p=>p.id)).size,points.length);
+const rows=points.map(p=>{
+ const all=L.questions(p), non=all.filter(e=>e.d!=='spelling');
+ assert.equal(new Set(all.map(e=>e.key)).size,all.length,`Duplicate practice key: ${p.id}`);
+ const dims=Object.fromEntries(L.requirements(p).map(d=>[d,non.filter(e=>e.d===d).length]));
+ const spelling=all.filter(e=>e.d==='spelling');
+ const spellingMetadata=spelling.filter(e=>L.metadata(p,e.q)).length;
+ const vocabularyWithSpelling=L.word(p)&&spelling.length>0;
+ const missing=vocabularyWithSpelling?['zh','en','context','usage'].filter(d=>(dims[d]||0)<L.defaults.distinct):[];
+ const insufficient=Object.entries(dims).filter(([d,n])=>n<L.defaults.distinct).map(([d])=>d);
+ return {id:p.id,title:p.title,level:p.level,source:p.id.startsWith('course:')?'course':'legacy',module:p.module||'',scored:p.questions.length,diagnostic:all.length-p.questions.length,nonSpelling:non.length,dimensions:dims,spelling:spelling.length,spellingMetadata,missingVocabularyDimensions:missing,insufficientDistinctVariants:insufficient,needsRemediationVariants:non.length<L.defaults.minimumTestSize,belowPreferredTestSize:non.length<L.defaults.testSize};
+});
+const levels=Object.fromEntries([...new Set(rows.map(r=>r.level))].sort().map(l=>{const r=rows.filter(r=>r.level===l);return [l,{points:r.length,scored:r.reduce((s,p)=>s+p.scored,0),needsRemediationVariants:r.filter(p=>p.needsRemediationVariants).length}]}));
+const modules=Object.fromEntries(Object.keys(WPCurriculum.modules).map(m=>{const r=rows.filter(p=>p.module===m);return [m,{points:r.length,scored:r.reduce((s,p)=>s+p.scored,0)}]}));
+const summary={points:rows.length,scored:rows.reduce((s,r)=>s+r.scored,0),diagnostic:rows.reduce((s,r)=>s+r.diagnostic,0),draftPoints:draft.length,draftQuestions:draft.reduce((s,p)=>s+p.questions.length,0),courseUnits:course.filter(p=>p.id==='course:'+(p.unitId||p.id.slice(7))).length,spellingQuestions:rows.reduce((s,r)=>s+r.spelling,0),spellingMetadata:rows.reduce((s,r)=>s+r.spellingMetadata,0),missingVocabularyDimensions:Object.fromEntries(['zh','en','context','usage'].map(d=>[d,rows.filter(r=>r.missingVocabularyDimensions.includes(d)).length])),needsRemediationVariants:rows.filter(r=>r.needsRemediationVariants).length,belowPreferredTestSize:rows.filter(r=>r.belowPreferredTestSize).length,levels,modules};
+if(process.argv.includes('--write'))fs.writeFileSync(require('node:path').resolve(__dirname,'../course/LEARNING-COVERAGE.json'),JSON.stringify({summary,points:rows},null,2)+'\n');
+console.log(JSON.stringify(summary,null,2));

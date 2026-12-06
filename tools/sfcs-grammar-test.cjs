@@ -1,0 +1,9 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),L=require('../learning.js');
+function load(f,k){const c={window:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),c);return JSON.parse(JSON.stringify(c.window[k]));}
+const bank=load('bank.js','WORDPET_BANK'),index=load('course/sfcs.js','WPSFCS'),by=new Map(bank.map(p=>[p.id,p]));
+assert.equal(index.grammar.length,14);assert.equal(new Set(index.grammar.map(r=>r.id)).size,14);let total=0;
+for(const row of index.grammar){const p=by.get(row.id);assert(p);assert(row.units.every(u=>index.units.some(x=>x.id===u)));const entries=L.questions(p).filter(e=>e.key.startsWith('sfcs41-grammar-'));assert.equal(entries.length,row.added);assert(entries.length>=6);assert.equal(new Set(entries.map(e=>e.key)).size,entries.length);for(const e of entries){assert.equal(e.d,'practice');assert.equal(e.q.options.length,0);assert(e.q.sentence.includes('___')&&e.q.answer&&e.q.explanation);assert(!L.word(p));}total+=entries.length;}
+assert.equal(total,88);
+if(process.argv[2]){const old=load(process.argv[2],'WORDPET_BANK');assert.equal(bank.length,old.length+2);for(const [i,p] of old.entries()){const now=bank[i];assert.deepEqual({...now,questions:now.questions.slice(0,p.questions.length)},p);}}
+const c={window:{WPSFCS:index},bank,console};vm.createContext(c);vm.runInContext(`const all=()=>bank;const esc=x=>String(x??'');const learningStatus=()=> '未學習';const learningSummary=points=>String(points.length);`,c);const src=fs.readFileSync('course/player.js','utf8');vm.runInContext(src.slice(src.lastIndexOf('function sfcsGrammarPanel()')),c);const html=vm.runInContext('sfcsGrammarPanel()',c);for(const row of index.grammar)assert(html.includes('data-v="'+row.id+'"'));assert(html.includes('第 2 學期 Unit 5'));console.log('RC41 grammar: 88 typed items, 14 points, four unit indexes, legacy exact question prefix, target buttons passed.');

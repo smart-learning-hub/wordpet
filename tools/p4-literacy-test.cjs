@@ -1,0 +1,19 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const c={window:{},console};vm.createContext(c);
+for(const f of ['course/curriculum.js','course/specialisms.js','course/batch-001.js','course/approved-001.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);
+c.window.WPCurriculum=c.WPCurriculum;
+vm.runInContext(fs.readFileSync('course/player.js','utf8'),c);
+vm.runInContext(`const isRecord=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);`,c);
+const res=vm.runInContext(`(()=>{const points=coursePoints.filter(p=>p.p4Literacy);const p=points[0];const s={p4Writing:{},courseDrafts:{}};p4SaveWriting(s,p.id,'First draft.');p4SaveWriting(s,p.id,'A revised draft.');let duplicate=false;try{p4SaveWriting(s,p.id,'A revised draft.')}catch(e){duplicate=true}return {count:points.length,questions:points.reduce((n,p)=>n+p.questions.length,0),allPassages:points.every(p=>p.questions.every(q=>q.sentence===p.example)),valid:validP4Writing(JSON.parse(JSON.stringify(s.p4Writing))),original:s.p4Writing[p.id][0].text,latest:s.courseDrafts[p.id],duplicate,words:p4WordCount("I've got a well-known book."),bad:validP4Writing({'bad':[]})}})()`,c);
+assert.equal(res.count,5);assert.equal(res.questions,35);assert(res.allPassages&&res.valid&&res.duplicate);assert.equal(res.original,'First draft.');assert.equal(res.latest,'A revised draft.');assert.equal(res.words,5);assert.equal(res.bad,false);console.log('P4 literacy: passage links, original/revision preservation, duplicate rejection, backup roundtrip and word count passed.');
+const rc27=vm.runInContext(`(()=>{
+ const samples=p4WritingFeedback('Yesterday i went home. She have a book. They was tired. He can went home. I did not ate lunch. It took a hour. The the book was new.');
+ const good=p4WritingFeedback('I went home. She has a book. They were tired. He can go home. I did not eat lunch. It took an hour.');
+ const rows=[{time:'2026-12-01T00:00:00.000Z',text:'I went home.'},{time:'2026-12-02T00:00:00.000Z',text:'I went to school.'}];
+ const ps=coursePoints.filter(p=>p.p4Literacy);return {flags:samples.map(x=>x.id),good:good.length,due:p4RewriteDue(rows),empty:p4RewriteDue([]),oral:ps.map(p=>P4_ORAL_TASKS[p.id.replace(/^course:/,'')].length),same:rows[0].text};
+})()`,c);
+assert.deepEqual(Array.from(rc27.flags),['capital-i','agreement','agreement-plural','modal-base','did-base','article','double-word']);assert.equal(rc27.good,0);assert.equal(rc27.due,Date.parse('2026-12-04T00:00:00Z'));assert.equal(rc27.empty,null);assert.deepEqual(Array.from(rc27.oral),[3,3,3,3,3]);assert.equal(rc27.same,'I went home.');console.log('RC27: seven proofreading patterns, clean control, two-day rewrite calculation, 15 oral prompts and original draft preservation passed.');
+
+const rc30=vm.runInContext(`(()=>{const ps=coursePoints.filter(p=>p.p4Literacy);const p=ps.find(p=>p.genre==='Story');const a=p4Structure(p,'First, I looked.\\n\\nThen I asked.');return {guides:Object.keys(P4_GENRE_GUIDES).length,variants:ps.map(p=>p.questions.filter(q=>q.id.startsWith('rc30-')).length),flags:p4WritingFeedback('She has went home. I decided to ate. They enjoy to swim. Two book. It is more better. She is interested on art.').map(x=>x.id),clean:p4WritingFeedback('She has gone home. I decided to eat. They enjoy swimming. Two books. It is better. She is interested in art.').length,words:a.wordTarget,paragraphs:a.paragraphs,connectors:a.connectors}})()`,c);
+assert.equal(rc30.guides,5);assert.deepEqual(Array.from(rc30.variants),[2,2,2,2,2]);assert.equal(rc30.flags.length,6);assert.equal(rc30.clean,0);assert.deepEqual(Array.from(rc30.words),[120,140]);assert.equal(rc30.paragraphs,2);assert.deepEqual(Array.from(rc30.connectors),['first','then']);console.log('RC30: five genre guides, ten inference variants, six additional proofreading rules and paragraph/connector checks passed.');

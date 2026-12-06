@@ -151,7 +151,7 @@ def smoke(page, context, url, site):
     page.get_by_text("寫作草稿已儲存").wait_for()
 
     page.reload()
-    assert page.locator("h1").inner_text().endswith("3.3.0 RC 21")
+    assert page.locator("h1").inner_text().endswith("3.3.0 RC 22")
     page.get_by_role("button", name="英語課程").click()
     page.locator(".entry").filter(has_text="讀懂出入口的簡短告示").get_by_role("button").click()
     assert page.get_by_label("寫作草稿").input_value() == draft

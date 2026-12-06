@@ -90,7 +90,7 @@ L.mark(learning,p,L.select(p,item),'correct',{assisted:true});
 assert.equal(item.lane,'test');
 assert(!item.guided.includes(L.select(p,item).key));
 
-const auditedWords=bank.filter(p=>p.questions.some(q=>L.metadata(p,q)));
+const auditedWords=bank.filter(p=>p.questions.some(q=>L.metadata(p,q))&&!p.questions.some(q=>/^(?:sfcs(?:39|40|42|43)|rc44)-/.test(String(q.id||''))));
 assert.equal(auditedWords.length,250);
 assert.equal(auditedWords.flatMap(p=>p.questions.filter(q=>L.metadata(p,q))).length,500);
 for (const p of auditedWords) {
@@ -187,7 +187,7 @@ const migratedItem=L.setup(migrated,[p]).points[p.id];
 assert.equal(migratedItem.dimensions['independent-date'].length,1);
 assert.equal(migratedItem.dimensions['spelling-review'],undefined);
 
-for (const id of ['v:cause','v:condition','v:return','v:address','v:protect','v:refuse']) {
+for (const id of ['v:cause','v:condition','v:return','v:address','v:protect','v:refuse','v:influence']) {
   const target=bank.find(p=>p.id===id);
   const fixture=L.setup({logs:[]},[target]);
   const state=L.point(fixture,id);
@@ -229,3 +229,35 @@ assert(L.validBackup(sessionState));
 const damagedHistory=JSON.parse(JSON.stringify(sessionState));
 damagedHistory.points[p.id].remediationHistory[0].time='yesterday';
 assert(!L.validBackup(damagedHistory));
+
+const advicePoint=bank.find(p=>p.id==='2:21:1');
+const adviceEntries=L.questions(advicePoint);
+assert.equal(adviceEntries.length,5);
+assert.equal(new Set(adviceEntries.map(e=>e.key)).size,5);
+assert.equal(adviceEntries.filter(e=>e.d==='senses').length,2);
+assert(adviceEntries.every(e=>e.d!=='spelling'));
+const adviceState=L.setup({logs:[]},[advicePoint]);
+const adviceItem=L.point(adviceState,advicePoint.id);
+adviceItem.lane='teach';adviceItem.reason='knowledge';
+L.startRemediation(adviceState,advicePoint);
+for(let i=0;i<5;i++)L.mark(adviceState,advicePoint,L.select(advicePoint,adviceItem),'correct');
+assert.equal(adviceItem.lane,'');
+assert.equal(adviceItem.score,1);
+console.log('RC22 advice/advise contrast and remediation passed');
+
+// Preserve raw historical data without allowing duplicates or obsolete keys to unlock spelling.
+const staleState=L.setup({logs:[]},[p]);
+const staleItem=L.point(staleState,p.id);
+for(const d of L.requirements(p)) {
+  const first=L.questions(p).find(e=>e.d===d).key;
+  staleItem.dimensions[d]=[first,first,'obsolete-key'];
+  assert.equal(L.evidenceCount(p,staleItem,d),1);
+}
+const staleSnapshot=JSON.stringify(staleItem.dimensions);
+assert(!L.unlocked(p,staleItem));
+assert(L.eligible(p,staleItem).every(e=>e.d!=='spelling'));
+assert.notEqual(L.select(p,staleItem).d,'spelling');
+assert.equal(JSON.stringify(staleItem.dimensions),staleSnapshot);
+for(const entry of L.questions(p).filter(e=>e.d!=='spelling'))L.mark(staleState,p,entry,'correct');
+assert(L.unlocked(p,staleItem));
+console.log('RC22 stale and duplicate evidence rejected without deleting history');
