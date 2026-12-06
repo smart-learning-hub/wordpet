@@ -1,12 +1,16 @@
 'use strict';
 
-const CACHE = 'wordpet-v3.3.0-rc.21';
+const CACHE = 'wordpet-v3.3.0-rc.48';
 const ASSETS = [
-  './learning.js?v=3.3.0-rc.21', './learning-ui.js?v=3.3.0-rc.21', './course/approved-001.js?v=3.3.0-rc.21',
-  './index.html', './app.js?v=3.3.0-rc.21',
-  './bank.js?v=3.1.0', './engine.js?v=3.1.0', './grammar31.js?v=3.1.0',
-  './course/curriculum.js?v=3.3.0-rc.21', './course/player.js?v=3.3.0-rc.21',
-  './course/specialisms.js?v=3.3.0-rc.21', './course/recorder.js?v=3.3.0-rc.21',
+  './course/sfcs.js?v=3.3.0-rc.48',
+  './course/p4-exam.js?v=3.3.0-rc.48',
+  './course/p4-audio.js?v=3.3.0-rc.48',
+  './course/voice.js?v=3.3.0-rc.48',
+  './learning.js?v=3.3.0-rc.48', './learning-ui.js?v=3.3.0-rc.48', './course/approved-001.js?v=3.3.0-rc.48',
+  './index.html', './app.js?v=3.3.0-rc.48',
+  './bank.js?v=3.3.0-rc.48', './engine.js?v=3.1.0', './grammar31.js?v=3.1.0',
+  './course/curriculum.js?v=3.3.0-rc.48', './course/player.js?v=3.3.0-rc.48',
+  './course/specialisms.js?v=3.3.0-rc.48', './course/recorder.js?v=3.3.0-rc.48',
   './course/a1-room-inventory.mp3',
   './course/a2-book-a-room.mp3',
   './course/b1-take-responsibility.mp3',
@@ -128,7 +132,7 @@ const ASSETS = [
   './course/b1-finished-past-time.mp3',
   './course/c2-quantifiers-and-domain.mp3',
   './course/c2-word-parts-proof-resistant.mp3',
-  './course/batch-001.js?v=3.3.0-rc.21',
+  './course/batch-001.js?v=3.3.0-rc.48',
   './course/a1-wear-or-carry.mp3',
   './course/a2-miss-common-meanings.mp3',
   './course/a2plus-bring-or-take.mp3',
@@ -181,11 +185,20 @@ async function cachedAsset(request, url) {
   const range = request.headers.get('Range');
   if (!range || !url.pathname.endsWith('.mp3')) return response;
   const bytes = await response.arrayBuffer();
-  const match = /^bytes=(\d+)-(\d*)$/.exec(range);
-  const start = match ? Number(match[1]) : bytes.byteLength;
-  const end = match?.[2] ? Math.min(Number(match[2]), bytes.byteLength - 1) : bytes.byteLength - 1;
-  if (start > end) {
-    return new Response(null, {status: 416, headers: {'Content-Range': `bytes */${bytes.byteLength}`}});
+  const match = /^bytes=(\d*)-(\d*)$/.exec(range);
+  const length = bytes.byteLength;
+  let start = length, end = length - 1;
+  if (match && (match[1] || match[2])) {
+    if (!match[1]) {
+      const suffix = Number(match[2]);
+      if (Number.isSafeInteger(suffix) && suffix > 0) start = Math.max(0, length - suffix);
+    } else {
+      start = Number(match[1]);
+      if (match[2]) end = Math.min(Number(match[2]), length - 1);
+    }
+  }
+  if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start < 0 || start > end) {
+    return new Response(null, {status: 416, headers: {'Content-Range': `bytes */${length}`}});
   }
   return new Response(bytes.slice(start, end + 1), {
     status: 206,

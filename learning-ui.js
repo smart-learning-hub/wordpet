@@ -26,6 +26,11 @@ function spellingForm() {
   const m=L.metadata(p,entry.q);
   const slots=L.pattern(q.answer,stage,learningConfig);
   current.hintCount=slots.filter(x=>x.fixed).length;
+  // At the independent stage, school targets use full text: no letter slots, word boundaries or answer length.
+  if(typeof sfcsHas==='function'&&sfcsHas(p)&&stage>=learningConfig.hints.length-1){
+    current.hintCount=0;
+    return `<div class="spelling-clues"><p><b>${esc(m.pos)}</b> · 獨立拼寫（無提示字母或格數）</p><p>${esc(m.zh)} · <span lang="en">${esc(m.en)}</span></p><p lang="en">${esc(m.sentence)}</p><form id="sfcsfullspell" class="row"><input id="sfcsfullanswer" aria-label="完整英文單詞或短語" lang="en" autocapitalize="none" autocomplete="off" spellcheck="false" maxlength="120" required ${result?'disabled':''} value="${result?esc(result.v):''}">${result?'':'<button class="primary" type="submit">確認</button><button type="button" data-a="spell-skip">暫時跳過</button><button type="button" data-a="spell-ambiguous">答案有歧義</button>'}</form></div>`;
+  }
   return `<div class="spelling-clues">
     <p><b>${esc(m.pos)}</b> · ${L.letters(q.answer).length} 個字母 · ${current.hintCount} 個提示</p>
     <p>${esc(m.zh)} · <span lang="en">${esc(m.en)}</span></p><p lang="en">${esc(m.sentence)}</p>
@@ -44,6 +49,8 @@ function spellingForm() {
 }
 
 function bindSpelling() {
+  const full=$('sfcsfullspell');
+  if(full){if(!result)full.onsubmit=e=>{e.preventDefault();const value=$('sfcsfullanswer').value.trim();if(value)answer(value)};return;}
   const form=$('spellingform');
   if (!form) return;
   if (result) {
@@ -150,6 +157,8 @@ function acknowledgeRemediation(p) {
 }
 
 const senseNotes = {
+  influence:'affect 通常作動詞，表示影響；effect 通常作名詞，表示效果或結果。effect 也可作動詞表示促成，affect 也有專業名詞用法。',
+  'give advice':'advice 是不可數名詞（some advice / a piece of advice）；advise 是動詞（advise someone to do something）。',
   cause:'cause 作動詞是「導致」，後面接結果；the cause of 則引出待解釋的事情。',
   condition:'in good condition 說的是狀況；on one condition 引出必須先滿足的條件。',
   return:'return to a place 指回到某處；return something to someone 指把物品交還。',

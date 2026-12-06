@@ -311,8 +311,197 @@
         'She refused their offer of help.',['She refused their offer of help.','She asked them for help.','She offered to help them.']],
       ['senses','哪個詞能直接接 to do？','The witness may ___ to answer the question.','refuse',['refuse','reject','rejection']],
       ['senses','哪個搭配最自然？','The editor decided not to accept the manuscript.','reject the manuscript',['reject the manuscript','reject to accept the manuscript','refuse to the manuscript']]
+    ],
+    influence: [
+      ['senses','哪個動詞與句中的 influence 意思相近？','Noise can influence concentration.','affect',['affect','effect','an effect']],
+      ['senses','選出表示影響結果的名詞。','Noise can influence sleep; it can have an adverse ___ on sleep.','effect',['effect','affect','affects']]
     ]
   };
+  const additionalPractice = {
+    '2:21:1': [
+      ['senses','選出適合空格的名詞。','She gave me some useful ___.','advice',['advice','advise','advises']],
+      ['senses','選出適合空格的動詞。','I would ___ you to check the details.','advise',['advise','advice','an advice']],
+      ['usage','哪一句用法正確？','You want to recommend a course.','Let me give you some advice.',['Let me give you some advice.','Let me give you an advice.','Let me advice you.']]
+    ]
+  };
+  // RC45: reviewed, fresh contexts for existing sense and preposition points.
+  const remediationContexts = {
+  "c:0": [
+    "Our village will **hold** a book fair in June.",
+    "The museum plans to **hold** a workshop on Saturday.",
+    "We will **hold** a quiz in the school hall."
+  ],
+  "c:1": [
+    "The jug can **hold** a litre of juice.",
+    "This lift can **hold** eight people.",
+    "The box can **hold** twelve small jars."
+  ],
+  "c:2": [
+    "Can you **hold** the rope while I tie it?",
+    "Please **hold** the umbrella above your head.",
+    "She used both hands to **hold** the heavy tray."
+  ],
+  "c:3": [
+    "The empty basket is quite **light**.",
+    "This jacket is **light** enough to carry in my bag.",
+    "The **light** parcel weighs only 100 grams."
+  ],
+  "c:4": [
+    "The plants need more **light** to grow.",
+    "A little **light** came through the curtains.",
+    "We read by the **light** of a lamp."
+  ],
+  "c:5": [
+    "The twins **run** a small bakery.",
+    "My uncle helps **run** a restaurant.",
+    "Volunteers **run** the community centre."
+  ],
+  "c:6": [
+    "Water **runs** through the narrow pipe.",
+    "Rainwater **runs** into the drain.",
+    "A small stream **runs** through the valley."
+  ],
+  "c:7": [
+    "You have the **right** to refuse an unfair request.",
+    "Every child has a **right** to education.",
+    "Members have the **right** to vote."
+  ],
+  "c:8": [
+    "The driver received a **fine** for speeding.",
+    "They paid a **fine** for breaking the rule.",
+    "Parking here may result in a **fine**."
+  ],
+  "c:9": [
+    "Reeds grow along the river **bank**.",
+    "The fisherman stood on the **bank** of the stream.",
+    "We walked along the **bank** of the river."
+  ],
+  "c:10": [
+    "It was **mean** of him to insult his friend.",
+    "Calling her names was a **mean** thing to do.",
+    "Do not be **mean** to the new pupil."
+  ],
+  "c:11": [
+    "The referee tried to be **fair** to both teams.",
+    "Everyone received a **fair** share of the food.",
+    "The judge gave both sides a **fair** hearing."
+  ],
+  "c:12": [
+    "Do they **charge** extra for a larger room?",
+    "The repair shop will **charge** us ten dollars.",
+    "Some museums **charge** visitors an entrance fee."
+  ],
+  "c:13": [
+    "You may **pick** one of these three books.",
+    "Please **pick** a partner for the task.",
+    "Each player can **pick** a different team name."
+  ],
+  "c:14": [
+    "Please **set** the alarm for seven.",
+    "We need to **set** a date for the picnic.",
+    "Can you **set** the timer for five minutes?"
+  ],
+  "c:15": [
+    "The main **point** of her speech was that everyone can help.",
+    "His final **point** concerned the cost of the trip.",
+    "I agree with your **point** about saving water."
+  ],
+  "c:16": [
+    "Small acts of kindness **matter**.",
+    "Your safety does **matter** to us.",
+    "The colour does not **matter** if the size is correct."
+  ],
+  "c:17": [
+    "Hurry or we will **miss** the train.",
+    "I left early so I would not **miss** the flight.",
+    "Do not **miss** the last ferry home."
+  ],
+  "c:18": [
+    "The curtains **match** the blue carpet.",
+    "Your scarf will **match** that coat.",
+    "The cushions **match** the sofa perfectly."
+  ],
+  "c:19": [
+    "The guide will **cover** several safety rules.",
+    "Today's lesson will **cover** three grammar patterns.",
+    "The report will **cover** transport and housing."
+  ],
+  "3:21:15": [
+    "I plan to apply _____ a summer course.",
+    "You can apply _____ a library card online.",
+    "She applied _____ a travel grant."
+  ],
+  "3:21:16": [
+    "Do you agree _____ your classmate?",
+    "I agree _____ the teacher on this issue.",
+    "We agree _____ you about the need for more bins."
+  ],
+  "3:21:17": [
+    "He succeeded _____ repairing the radio.",
+    "They succeeded _____ finding a safer route.",
+    "Mia hopes to succeed _____ completing the challenge."
+  ],
+  "3:21:18": [
+    "The meal consists _____ soup and bread.",
+    "The course consists _____ six lessons.",
+    "The kit consists _____ three separate parts."
+  ],
+  "3:21:19": [
+    "Try to focus _____ the speaker's main idea.",
+    "We should focus _____ the most urgent problem.",
+    "The lesson focuses _____ reading skills."
+  ],
+  "3:21:20": [
+    "Many people suffer _____ hay fever in spring.",
+    "She suffers _____ back pain.",
+    "The village suffers _____ frequent floods."
+  ],
+  "3:21:21": [
+    "He is recovering _____ a broken leg.",
+    "She needs time to recover _____ the operation.",
+    "The town is recovering _____ the storm."
+  ],
+  "3:21:22": [
+    "The team is preparing _____ the match.",
+    "We must prepare _____ the interview.",
+    "They prepared _____ the school concert."
+  ],
+  "3:21:23": [
+    "The guests complained _____ the cold food.",
+    "He complained _____ the long queue.",
+    "Residents complained _____ the loud music."
+  ],
+  "3:21:24": [
+    "I congratulated Ben _____ his success.",
+    "We congratulated the team _____ its victory.",
+    "She congratulated me _____ passing the test."
+  ],
+  "3:21:25": [
+    "The lid prevents dust _____ entering the box.",
+    "This barrier prevents cars _____ reaching the path.",
+    "The cover prevents rain _____ damaging the machine."
+  ],
+  "3:21:26": [
+    "I am accustomed _____ travelling by train.",
+    "He is accustomed _____ working in a quiet room.",
+    "They are accustomed _____ cold winters."
+  ],
+  "3:21:27": [
+    "She is capable _____ carrying the box alone.",
+    "The machine is capable _____ printing in colour.",
+    "He is capable _____ managing the task himself."
+  ],
+  "3:21:28": [
+    "Are you familiar _____ the rules of this game?",
+    "She is familiar _____ the neighbourhood.",
+    "I am familiar _____ this type of question."
+  ],
+  "3:21:29": [
+    "My sister is keen _____ painting.",
+    "The children are keen _____ playing chess.",
+    "He is keen _____ learning new languages."
+  ]
+};
   const questionCache = new WeakMap();
   const clean = s => String(s ?? '').normalize('NFKC').toLowerCase().trim()
     .replace(/[’‘]/g, "'").replace(/[‐‑‒–—]/g, '-').replace(/\s+/g, ' ');
@@ -442,7 +631,18 @@
     if (questionCache.has(p)) return questionCache.get(p);
     const entries = p.questions.map((q,i)=>({q,i,key:String(q.id ?? i),d:dimension(p,q)}));
     questionCache.set(p,entries);
-    if (!word(p)) return entries;
+    if (!word(p)) {
+      for (const [index,[d,prompt,sentence,answer,options]] of (additionalPractice[p.id]||[]).entries()) {
+        entries.push({q:{prompt,sentence,answer,options,explanation:answer},i:-100-index,key:'contrast-'+index,d});
+      }
+      for (const [index,sentence] of (remediationContexts[p.id]||[]).entries()) {
+        const source=p.questions[index%2];
+        // Retain the original sense, answer and distractors; use new contexts.
+        const q={...source,sentence};
+        entries.push({q,i:-300-index,key:'rc45-remediation-'+index,d:dimension(p,q)});
+      }
+      return entries;
+    }
     const zh = entries.find(e=>e.d==='zh')?.q;
     const en = entries.find(e=>e.d==='en')?.q;
     const title = p.title;
@@ -482,9 +682,15 @@
   function requirements(p) {
     return [...new Set(questions(p).filter(e=>e.d!=='spelling').map(e=>e.d))];
   }
+  // Keep historical records intact, but count only distinct keys that still match
+  // a real question in the same dimension. Imported stale keys cannot unlock spelling.
+  function evidenceCount(p,item,d) {
+    const allowed = new Set(questions(p).filter(e=>e.d===d).map(e=>e.key));
+    return new Set((item?.dimensions[d]||[]).filter(key=>allowed.has(key))).size;
+  }
   function unlocked(p,item,cfg=defaults) {
     const applicable = requirements(p);
-    return word(p) && applicable.length>0 && applicable.every(d=>(item?.dimensions[d]?.length||0)>=cfg.distinct);
+    return word(p) && applicable.length>0 && applicable.every(d=>evidenceCount(p,item,d)>=cfg.distinct);
   }
   function eligible(p,item,cfg=defaults) {
     const canSpell=unlocked(p,item,cfg) && !item?.lane;
@@ -503,7 +709,7 @@
       return alternative.find(e=>!item.guided?.includes(e.key)) || alternative[0] || untried[0] || null;
     }
     const pending=pool.filter(e=>e.d!=='spelling' &&
-      (item?.dimensions[e.d]?.length||0)<cfg.distinct &&
+      evidenceCount(p,item,e.d)<cfg.distinct &&
       !item?.dimensions[e.d]?.includes(e.key));
     if (word(p) && pending.length) return pending[offset%pending.length];
     const spellings=pool.filter(e=>e.d==='spelling');
@@ -625,7 +831,7 @@
     const dims=requirements(p);
     const semantic=dims.length && dims.every(d=>{
       const available=questions(p).filter(e=>e.d===d).length;
-      return (item.dimensions[d]?.length||0)>=(word(p)?cfg.distinct:Math.min(cfg.distinct,available));
+      return evidenceCount(p,item,d)>=(word(p)?cfg.distinct:Math.min(cfg.distinct,available));
     });
     if (!semantic || (word(p) && !item.independent)) return '學習中';
     const good=item.attempts>0 && item.right/item.attempts>=cfg.accuracy;
@@ -638,7 +844,7 @@
     return enoughReviews&&fsrs?.stability>=cfg.stabilityDays?'長期掌握':'已掌握';
   }
 
-  const api={defaults,labels,clean,letters,word,spelling,courseInputKind,metadata,classifySpelling,validBackup,setup,point,questions,requirements,unlocked,eligible,select,startRemediation,pattern,mark,status};
+  const api={defaults,labels,clean,letters,word,spelling,courseInputKind,metadata,classifySpelling,validBackup,setup,point,questions,requirements,evidenceCount,unlocked,eligible,select,startRemediation,pattern,mark,status};
   global.WPLearning=api;
   if (typeof module!=='undefined') module.exports=api;
 })(typeof window==='undefined'?globalThis:window);
