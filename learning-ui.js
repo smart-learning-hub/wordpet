@@ -131,7 +131,8 @@ function finishSpellingWithoutScore(kind,value='') {
     mode,question:q.prompt,answer:value,correct:q.answer,dimension:'spelling',hintLetters:hintCount,
     spellingStage:item.stage,outcome:kind,assisted:hintCount>0,remediation:item.reason});
   if(kind==='ambiguous')s.flags.push({id:p.id,variant:i,time:new Date().toISOString(),reason:kind,answer:value});
-  result={neutral:true,ok:kind==='synonym',v:value};
+  if(kind==='synonym'){s.xp+=10;s.training[p.cat]+=10;P26.award(s,true);battleRecord26(true,true)}
+  result={neutral:true,ok:kind==='synonym',v:value,reward:kind==='synonym'?10:0};
   save();
   render();
 }
