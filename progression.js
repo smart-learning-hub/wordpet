@@ -43,15 +43,32 @@ const foods31=[['apple','蘋果','🍎',15,12],['banana','香蕉','🍌',15,12],
 const fees31=[0,100,150,250,350,500],milestones31=[[3,5],[7,10],[14,25],[21,40],[30,60],[60,150],[100,300]];
 function care31(s,now=Date.now()){let p=data(s);if(!p.care31||typeof p.care31!=='object')p.care31={};let id=s.activeBreed||'default',r=p.care31[id];if(!r||typeof r!=='object')r=p.care31[id]={severity:0,lastCare:now,feeds:0,lastFeed:0};r.severity=Math.min(5,Math.max(0,Math.trunc(Number(r.severity)||0)));if(!Number.isFinite(r.lastCare))r.lastCare=now;return r;}
 function recover31(s,now=Date.now()){let r=care31(s,now);if(s.vacation){r.lastCare=now;return r;}let steps=Math.floor(Math.max(0,now-r.lastCare)/21600000);if(steps){r.severity=Math.max(0,r.severity-steps);r.lastCare+=steps*21600000;}return r;}
-function feed31(s,id='basic',now=Date.now()){let r=recover31(s,now),f=foods31.find(x=>x[0]===id);if(id!=='basic'&&!f)return false;if(f&&s.coins<f[3])return false;if(s.hunger>=99.5)return false;if(f)s.coins-=f[3];let amount=f?f[4]:s.food>0?20:8;if(!f&&s.food>0)s.food--;if(now-r.lastFeed>=3600000)r.feeds=0;r.feeds++;r.lastFeed=now;let over=s.hunger+amount>110;if(over&&r.feeds>=3&&!s.vacation){r.severity=Math.min(5,r.severity+1);r.lastCare=now;}s.hunger=Math.min(100,s.hunger+amount);return true;}
-function treat31(s,confirmed,now=Date.now()){let r=recover31(s,now),fee=fees31[r.severity];if(confirmed!==true||!fee||s.coins<fee)return false;s.coins-=fee;r.severity=0;r.lastCare=now;return true;}
+function feed31(s,id='basic',now=Date.now()){
+ let r=recover31(s,now),f=foods31.find(x=>x[0]===id);r.notice345='';
+ if(id!=='basic'&&!f)return false;
+ if(f&&s.coins<f[3]){r.notice345='金幣不足。';return false;}
+ if(s.hunger>=90){r.notice345='已經吃飽了，等肚子餓一點再餵吧。';return false;}
+ if(r.severity&&now-r.lastFeed<1800000){r.notice345='腸胃正在休息，請至少等30分鐘再少量餵食。';return false;}
+ if(r.severity&&f){r.notice345='腸胃不適期間先用少量基本食物，暫停優質食品。';return false;}
+ const label=f?f[1]:'基本食物',amount=f?f[4]:s.food>0?20:8;
+ if(now-r.lastFeed>=3600000)r.feeds=0;
+ const portion=Math.min(amount,Math.max(0,100-s.hunger),r.severity?8:100);
+ // Only repeated substantial feeding with a high starting fullness can cause discomfort.
+ const over=s.hunger>=75&&s.hunger+amount>110&&r.feeds>=3&&now-r.lastFeed<3600000;
+ if(over&&!s.vacation&&!r.severity){r.notice345='一小時內已多次餵食，先不要再吃'+label+'，休息一下可避免消化不良。';return false;}
+ if(f)s.coins-=f[3];if(!f&&s.food>0)s.food--;
+ r.feeds++;r.lastFeed=now;r.lastFood345=label;s.hunger=Math.min(100,s.hunger+portion);
+ if(!s.vacation&&!r.severity&&r.feeds>=5&&portion>=15&&s.hunger>=95){r.severity=1;r.lastCare=now;r.cause345={food:label,reason:'一小時內至少五次餵食，最後一餐後過飽',at:now};}
+ r.notice345='已餵食 '+label+'（飽食度 +'+Math.round(portion)+'）'+(portion<amount?'，已自動減少份量，避免吃太飽。':'。');if(r.severity&&r.cause345?.at===now)r.notice345+=' 腸胃輕微不適：請先休息。';return true;
+}
+function treat31(s,confirmed,now=Date.now()){let r=recover31(s,now),fee=fees31[r.severity];if(confirmed!==true||!fee||s.coins<fee)return false;s.coins-=fee;r.treatment345={at:now,fee,cause:r.cause345||null};r.severity=0;r.lastCare=now;r.feeds=0;r.lastFeed=0;return true;}
 function date31(date){return Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000;}
 function streak31(s){let p=data(s);if(!p.streak31||typeof p.streak31!=='object')p.streak31={days:0,last:null,best:0};return p.streak31;}
 function victory31(s,b,date=new Date()){let r=streak31(s),d=date31(date);if(!b.finished||b.streakRecorded31)return 0;b.streakRecorded31=true;if(b.won){if(r.last===d)return 0;r.days=r.last===d-1?r.days+1:1;r.last=d;r.best=Math.max(r.best,r.days);let reward=milestones31.find(x=>x[0]===r.days)?.[1]||0;s.coins+=reward;return reward;}return 0;}
 // Alpha32: local friends and mastery-based adventure progress.
 const friends32=[['rabbit','🐰',3],['cat','🐱',5],['panda','🐼',7],['dog','🐶',9],['bear','🐻',11],['owl','🦉',13]];
 function mapProgress32(points,records,mastered){return levels.map(l=>{const pool=points.filter(p=>p.level===l);const n=pool.filter(p=>mastered(records[p.id])).length;return {level:l,total:pool.length,mastered:n};});}
-function mapPosition32(rows){let i=rows.findIndex(r=>r.total>0&&r.mastered<r.total);if(i<0)i=Math.max(0,rows.findLastIndex(r=>r.total>0));const r=rows[i];return {index:i,fraction:r?.total?Math.min(1,r.mastered/r.total):0};}
+function mapPosition32(rows){const total=rows.reduce((n,r)=>n+r.total,0),mastered=rows.reduce((n,r)=>n+r.mastered,0),ratio=total?Math.min(1,mastered/total):0;const distance=ratio*Math.max(0,rows.length-1),index=Math.floor(distance);return {index,fraction:distance-index,ratio,mastered,total};}
 function mapFriends32(s,now=Date.now()){const p=data(s);if(!p.map32||typeof p.map32!=='object')p.map32={friends:[],start:now};const m=p.map32;if(!Number.isFinite(m.start))m.start=now;if(!Array.isArray(m.friends))m.friends=[];m.friends=[...new Set(m.friends)].filter(id=>friends32.some(f=>f[0]===id));return friends32.map(([id,icon,pace],i)=>{const days=Math.max(0,Math.floor((now-m.start)/86400000));const distance=Math.min(8.99,(i+1)*.18+days*pace/100);return {id,icon,added:m.friends.includes(id),index:Math.floor(distance),fraction:distance%1};});}
 function toggleFriend32(s,id,now=Date.now()){if(!friends32.some(f=>f[0]===id))return false;mapFriends32(s,now);const m=data(s).map32;m.friends=m.friends.includes(id)?m.friends.filter(x=>x!==id):[...m.friends,id];return true;}
 // Alpha33: fixed-cohort, local-only learning race; synthetic activity is never evidence.
